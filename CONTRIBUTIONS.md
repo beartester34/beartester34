@@ -37,10 +37,10 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 |---|---|---|---|
 | UK AI Security Institute, Inspect | AI safety | model_graded_qa with custom instructions read "GRADE: Cannot determine" as correct | [#6819](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6819) |
 | EleutherAI lm-evaluation-harness | LLM evaluation | gsm8k majority vote counted invalid answers and split "1,000" from "1000" | [#4678](https://github.com/EleutherAI/lm-evaluation-harness/issues/4678) |
-| CrewAI | AI agents | A  tool argument reached the tool as the text "None" | [#9879](https://github.com/crewAIInc/crewAI/issues/9879) |
+| CrewAI | AI agents | A `None` tool argument reached the tool as the text "None" | [#9879](https://github.com/crewAIInc/crewAI/issues/9879) |
 | CrewAI | AI agents | Tool instructions showed optional arguments as required | [#9882](https://github.com/crewAIInc/crewAI/issues/9882) |
 | Snowflake Snowpark | Data tooling | Local testing gave wrong results for DATEDIFF, MOD, SMALLINT and decimals | [#4561](https://github.com/snowflakedb/snowpark-python/issues/4561), [#4562](https://github.com/snowflakedb/snowpark-python/issues/4562), [#4563](https://github.com/snowflakedb/snowpark-python/issues/4563), [#4564](https://github.com/snowflakedb/snowpark-python/issues/4564) |
-| Cloudflare workers-sdk | Developer tooling |  ignored edits to  while running | [#17157](https://github.com/cloudflare/workers-sdk/issues/17157) |
+| Cloudflare workers-sdk | Developer tooling | `wrangler dev` ignored edits to `.dev.vars` while running | [#17157](https://github.com/cloudflare/workers-sdk/issues/17157) |
 
 Security research: 4 vulnerability reports filed on HackerOne (2 found independently but already reported by others, 2 under review), plus private disclosures to vendor security teams. No details are shared while fixes are pending.
 
