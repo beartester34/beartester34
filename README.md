@@ -12,7 +12,7 @@ I’m Sunny Raghvendra Singh, a freelance full-stack web developer in India. I l
 
 [Open-source contributions →](CONTRIBUTIONS.md) · [CV (JSON)](resume.json)
 
-**I’m open to remote contract work** in full-stack web development, technical SEO, data engineering and applied AI. I also welcome research collaborations on LLM evaluation and threat analysis. [Get in touch →](https://sunny.firstlightdog.com/contact/)
+**I’m open to remote roles and contracts** in AI evaluation, verifying AI-written code, full-stack web development, technical SEO and data engineering. I also welcome research collaborations on LLM evaluation and threat analysis. [Get in touch →](https://sunny.firstlightdog.com/contact/)
 
 ### How Cooper led me into AI research
 

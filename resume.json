@@ -2,12 +2,12 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/jsonresume.org/master/packages/schema/schema.json",
   "basics": {
     "name": "Sunny Raghvendra Singh",
-    "label": "Freelance Full-Stack Web Developer | Applied AI & LLM Evaluation",
+    "label": "LLM Evaluation & AI Agents Engineer | Full-Stack | Remote (India)",
     "location": {
       "countryCode": "IN"
     },
     "url": "https://sunny.firstlightdog.com/",
-    "summary": "I have 16 years of experience building websites for clients. I work across full-stack development, technical SEO and infrastructure reliability. I build crawlers and data pipelines for research, analyse threat activity from honeypot logs, and evaluate how accurately language models extract information from text.",
+    "summary": "I have 16 years of experience building websites for clients. I work across full-stack development, technical SEO and infrastructure reliability. I build with AI tools in a custom detection-and-fix workflow I have developed over time, and I check their output with tests before anything ships. I find and fix bugs in open-source LLM-evaluation and AI-safety libraries, build crawlers and data pipelines for research, analyse threat activity from honeypot logs, and evaluate how accurately language models extract information from text.",
     "profiles": [
       {
         "network": "Contact",
@@ -29,15 +29,16 @@
       }
     ]
   },
-  "objective": "Open to remote contracts in full-stack web development, technical SEO, data engineering and applied AI. I welcome research collaborations on LLM evaluation and threat analysis.",
+  "objective": "Open to remote roles and contracts in AI evaluation, verifying AI-written code, full-stack web development, technical SEO and data engineering. I welcome research collaborations on LLM evaluation and threat analysis.",
   "work": [
     {
       "name": "Self-employed",
       "position": "Freelance Full-Stack Web Developer",
       "summary": "Build and maintain websites and web applications, from the user interface through deployment and monitoring.",
       "highlights": [
+        "Ship web apps and tools with AI tools in my own workflow, with regression tests and independent review before release.",
         "Develop with Next.js and Astro. Implement structured data, sitemaps, redirects and indexing rules, and verify what search crawlers receive.",
-        "Use Cloudflare edge caching and build monitoring tools for servers and web applications. Analyse HTTP honeypot requests and recorded SSH sessions to study attacker behaviour."
+        "Use Cloudflare edge caching, Docker and Linux servers, and build monitoring tools for servers and web applications. Analyse HTTP honeypot requests and recorded SSH sessions to study attacker behaviour."
       ]
     }
   ],
@@ -48,6 +49,18 @@
     }
   ],
   "skills": [
+    {
+      "name": "AI evaluation and AI-assisted engineering",
+      "keywords": [
+        "AI evals",
+        "LLM-as-judge testing",
+        "LLM agents",
+        "multi-agent workflows",
+        "verifying AI-written code",
+        "regression testing",
+        "bug reproduction"
+      ]
+    },
     {
       "name": "Full-stack development and search",
       "keywords": [
@@ -70,22 +83,24 @@
       ]
     },
     {
-      "name": "Applied AI",
+      "name": "Applied AI research",
       "keywords": [
         "LLM evaluation",
         "annotation design",
         "human reference labels",
-        "precision and recall",
-        "multi-agent workflows"
+        "precision and recall"
       ]
     },
     {
-      "name": "Infrastructure and threat analysis",
+      "name": "Infrastructure, DevOps and security",
       "keywords": [
         "Linux",
+        "Docker",
+        "DevOps",
         "Go",
         "infrastructure monitoring",
         "outage recovery",
+        "vulnerability reporting",
         "HTTP honeypot analysis",
         "SSH session analysis"
       ]
@@ -93,12 +108,16 @@
   ],
   "projects": [
     {
-      "name": "Open-source LLM evaluation tools",
+      "name": "Open-source fixes for LLM-evaluation and AI tools",
       "url": "https://github.com/beartester34/beartester34/blob/main/CONTRIBUTIONS.md",
-      "description": "Investigated scoring errors in open-source evaluation libraries and submitted fixes with regression tests.",
+      "description": "Found bugs in other people's open-source projects and sent fixes: 22 pull requests and 34 bug reports across 24 projects, including UK AI Security Institute's control-arena and Inspect, DeepEval, Ragas, TruLens, Opik, LangChain openevals, W&B Weave, Haystack and LiteLLM. Code fixes come with tests. Pull requests are under review.",
       "highlights": [
         "In ControlArena, an invalid score of 11/10 could be recorded as a perfect 10. In DeepEval, a strict binary judge could accept scores outside the allowed range."
       ]
+    },
+    {
+      "name": "Security research",
+      "description": "Filed 4 vulnerability reports on HackerOne: 2 found independently but already reported by others, 2 under review. Also sent private disclosures to vendor security teams."
     },
     {
       "name": "Server and application monitoring",
