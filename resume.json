@@ -110,7 +110,7 @@
     {
       "name": "Open-source fixes for LLM-evaluation and AI tools",
       "url": "https://github.com/beartester34/beartester34/blob/main/CONTRIBUTIONS.md",
-      "description": "Found bugs in other people's open-source projects and sent fixes: 22 pull requests and 41 bug reports across 25 projects, including UK AI Security Institute's control-arena and Inspect, DeepEval, Ragas, TruLens, Opik, LangChain openevals, W&B Weave, Haystack and LiteLLM. Code fixes come with tests. Pull requests are under review.",
+      "description": "Found bugs in other people's open-source projects and sent fixes: 33 pull requests and 43 bug reports across 25 projects, including UK AI Security Institute's control-arena and Inspect, DeepEval, Ragas, TruLens, Opik, LangChain openevals, W&B Weave, Haystack and LiteLLM. Code fixes come with tests. 1 merged, 32 under review.",
       "highlights": [
         "In ControlArena, an invalid score of 11/10 could be recorded as a perfect 10. In DeepEval, a strict binary judge could accept scores outside the allowed range."
       ]
