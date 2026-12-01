@@ -6,7 +6,7 @@ I’m Sunny Raghvendra Singh, a freelance full-stack web developer in India. I l
 
 **Web & data** — I build websites, work on technical SEO and develop crawlers that turn web content into structured datasets.
 
-**Infrastructure & security** — I build server monitoring tools and analyse HTTP honeypot logs and recorded SSH sessions to understand attacker behaviour.
+**Infrastructure & security** — I build server monitoring tools and run a honeypot to understand attacker behaviour. A year of its data is now open: [Bear Builds Honeynet](https://github.com/beartester34/bearbuilds-honeynet), 9.8 million attack events on [Hugging Face](https://huggingface.co/datasets/firstlightdog/bearbuilds-honeynet) and [Zenodo](https://doi.org/10.5281/zenodo.24705488).
 
 **Applied AI** — I test what language models extract correctly, what they misattribute and what they miss.
 
