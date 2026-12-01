@@ -30,7 +30,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | bunny.net Token Authentication | CDN tooling | README had the signing message order wrong | [#26](https://github.com/BunnyWay/BunnyCDN.TokenAuthentication/pull/26) | Under review |
 | bunny.net Terraform provider | Infrastructure | Secret attributes not marked sensitive | [#108](https://github.com/BunnyWay/terraform-provider-bunnynet/pull/108) | Under review |
 | sbi | Statistics | z-scoring bug with independent priors | [#2226](https://github.com/sbi-dev/sbi/pull/2226) | Under review |
-| inspect_ai | — | fix: custom-instruction model grading no longer scores non-grade verdicts like "GRADE: Cannot determine" as correct | [#6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834) | Under review |
+| inspect_ai | — | fix: custom-instruction model grading no longer scores non-grade verdicts like "GRADE: Cannot determine" as correct | [#6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834) | Merged |
 | evidently | — | Fix ContextRelevance score grouping for unsorted or duplicate indexes | [#2008](https://github.com/evidentlyai/evidently/pull/2008) | Under review |
 | trulens | — | fix(feedback): keep few-shot examples when generate_system_prompt uses the default prompt | [#3121](https://github.com/truera/trulens/pull/3121) | Under review |
 | crewAI | — | fix(tools): preserve original nullability in ReAct prompts | [#9971](https://github.com/crewAIInc/crewAI/pull/9971) | Under review |
