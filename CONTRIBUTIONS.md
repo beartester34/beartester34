@@ -35,7 +35,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | TruLens | LLM evaluation | Few-shot examples were dropped when the default system prompt was used | [#3121](https://github.com/truera/trulens/pull/3121) | Under review |
 | CrewAI | AI agents | ReAct prompts showed optional tool arguments as required | [#9971](https://github.com/crewAIInc/crewAI/pull/9971) | Under review |
 | EleutherAI lm-evaluation-harness | LLM evaluation | GSM8K self-consistency voted on raw answers ("1,000" vs "1000"); adds normalized variants | [#4684](https://github.com/EleutherAI/lm-evaluation-harness/pull/4684) | Under review |
-| Opik | LLM evaluation | Streamed Azure OpenAI traces lost their model, id and created | [#9890](https://github.com/comet-ml/opik/pull/9890) | Under review |
+| Opik | LLM evaluation | Streamed Azure OpenAI traces lost their model, id and created | [#9890](https://github.com/comet-ml/opik/pull/9890) | Merged |
 | Giskard | LLM evaluation | SemanticSimilarity check didn't return ERROR for collection inputs | [#3013](https://github.com/Giskard-AI/giskard-oss/pull/3013) | Under review |
 | CrewAI | AI agents | A bare None in ReAct tool input reached the tool as the text "None" | [#9990](https://github.com/crewAIInc/crewAI/pull/9990) | Under review |
 | Hugging Face lighteval | LLM evaluation | Swiss legal and MixEval judges misread integer and multi-digit verdicts | [#1547](https://github.com/huggingface/lighteval/pull/1547) | Under review |
