@@ -47,6 +47,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | Project | Area | What was wrong | Issue |
 |---|---|---|---|
 | UK AI Security Institute, Inspect | AI safety | model_graded_qa with custom instructions read "GRADE: Cannot determine" as correct | [#6819](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6819) |
+| Giskard | LLM evaluation | FnCheck / from_fn raised TypeError when a check returned a NumPy boolean. Fixed in [#3006](https://github.com/Giskard-AI/giskard-oss/pull/3006) by another contributor before my PR was ready | [#3005](https://github.com/Giskard-AI/giskard-oss/issues/3005) |
 | EleutherAI lm-evaluation-harness | LLM evaluation | gsm8k majority vote counted invalid answers and split "1,000" from "1000" | [#4678](https://github.com/EleutherAI/lm-evaluation-harness/issues/4678) |
 | CrewAI | AI agents | A `None` tool argument reached the tool as the text "None" | [#9879](https://github.com/crewAIInc/crewAI/issues/9879) |
 | CrewAI | AI agents | Tool instructions showed optional arguments as required | [#9882](https://github.com/crewAIInc/crewAI/issues/9882) |
