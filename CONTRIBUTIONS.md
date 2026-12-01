@@ -67,7 +67,7 @@ After I reported these, other contributors opened their own fixes too. One has b
 - **CrewAI** [#9882](https://github.com/crewAIInc/crewAI/issues/9882): another fix in [#9887](https://github.com/crewAIInc/crewAI/pull/9887); mine is [#9971](https://github.com/crewAIInc/crewAI/pull/9971).
 - **CrewAI** [#9879](https://github.com/crewAIInc/crewAI/issues/9879): another fix in [#9889](https://github.com/crewAIInc/crewAI/pull/9889); mine is [#9990](https://github.com/crewAIInc/crewAI/pull/9990).
 - **LiteLLM** [#54860](https://github.com/BerriAI/litellm/issues/54860): another fix in [#54863](https://github.com/BerriAI/litellm/pull/54863); mine is [#54864](https://github.com/BerriAI/litellm/pull/54864).
-- **TruLens** [#3119](https://github.com/truera/trulens/issues/3119): fix in [#3120](https://github.com/truera/trulens/pull/3120) by another contributor.
+- **TruLens** [#3119](https://github.com/truera/trulens/issues/3119): fix in [#3120](https://github.com/truera/trulens/pull/3120) by another contributor; my [#3121](https://github.com/truera/trulens/pull/3121) fixes a related bug on the template path.
 - **W&B Weave** [#8116](https://github.com/wandb/weave/issues/8116): fix in [#8117](https://github.com/wandb/weave/pull/8117) by another contributor.
 
 Security research: responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.
