@@ -58,7 +58,15 @@ def repo_of(item):
     return item["repository_url"].split("/repos/", 1)[1]
 
 
+# PRs a maintainer landed as their own commit (GitHub shows them closed, not merged).
+MERGED_VIA_COMMIT = {
+    "https://github.com/BunnyWay/terraform-provider-bunnynet/pull/108",  # commit 80924b2
+}
+
+
 def status_of(pr):
+    if pr.get("html_url") in MERGED_VIA_COMMIT:
+        return "Merged"
     if pr.get("pull_request", {}).get("merged_at"):
         return "Merged"
     return "Closed" if pr["state"] == "closed" else "Under review"

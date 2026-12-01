@@ -40,6 +40,7 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 - **[Inspect #6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834)** ✅ merged — model grading with custom instructions counted "GRADE: Cannot determine" as correct.
 - **[Opik #9777](https://github.com/comet-ml/opik/pull/9777)** ✅ merged — G-Eval failed to read its reason when the JSON came wrapped.
 - **[Opik #9890](https://github.com/comet-ml/opik/pull/9890)** ✅ merged — streamed Azure OpenAI traces lost their model, id and created.
+- **[bunny.net Terraform provider #108](https://github.com/BunnyWay/terraform-provider-bunnynet/pull/108)** ✅ merged — secret attributes weren't marked sensitive; shipped in v0.21.0.
 - **[control-arena #970](https://github.com/UKGovernmentBEIS/control-arena/pull/970)** 🟡 open — a score ratio was read as its denominator, so 11/10 was recorded as 10.
 - **[lm-evaluation-harness #4684](https://github.com/EleutherAI/lm-evaluation-harness/pull/4684)** 🟡 open — GSM8K majority votes split "1,000" and "1000".
 
