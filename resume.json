@@ -118,6 +118,16 @@
       ]
     },
     {
+      "name": "Bear Builds Honeynet",
+      "url": "https://github.com/beartester34/bearbuilds-honeynet",
+      "startDate": "2025-11-22",
+      "description": "Open data from my decoy VPS: 9,793,688 deduplicated attack events from 58,270 source IPs over 372 days (SSH, MySQL, VPN logins, web panels), plus four weeks of fake AI and developer tools (Ollama, MCP, Kubernetes, Docker). Released as v1.0.0 in Dec 2026 under CC BY 4.0.",
+      "highlights": [
+        "Fake AI and developer tools got 68,145 requests in four weeks; scanners sent MCP initialize handshakes but never listed or called a tool.",
+        "Dataset on Hugging Face (huggingface.co/datasets/firstlightdog/bearbuilds-honeynet) and Zenodo (DOI 10.5281/zenodo.24705488)."
+      ]
+    },
+    {
       "name": "Security research",
       "description": "Responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending."
     },
@@ -138,6 +148,12 @@
     }
   ],
   "publications": [
+    {
+      "name": "Bear Builds Honeynet v1.0.0: a year of attack traffic to a decoy VPS",
+      "publisher": "Zenodo and Hugging Face (open dataset)",
+      "releaseDate": "2026-12-01",
+      "url": "https://doi.org/10.5281/zenodo.24705488"
+    },
     {
       "name": "Speaker-level care-practice attribution in canine-diabetes discussions: a preregistered single-annotator evaluation of a language model",
       "publisher": "Zenodo (preprint)",
