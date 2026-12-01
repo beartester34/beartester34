@@ -79,8 +79,14 @@ def main():
                f"**{n_pr} pull requests and {n_is} bug reports across {n_proj} projects.**", old_c)
 
     lines, seen, last_pr_row = c.split("\n"), set(), None
+    in_pr_section = False
     for i, ln in enumerate(lines):
-        if ln.startswith("|") and "/pull/" in ln:
+        # Only the "## Pull requests" table holds my PRs; other sections may link
+        # to other people's PRs and must not be touched or used as the insert point.
+        if ln.startswith("## "):
+            in_pr_section = ln.strip() == "## Pull requests"
+            continue
+        if in_pr_section and ln.startswith("|") and "/pull/" in ln:
             last_pr_row = i
             urls = re.findall(r"\((https://github\.com/[^)]+/pull/\d+)\)", ln)
             seen.update(urls)

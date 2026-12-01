@@ -47,12 +47,28 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | Project | Area | What was wrong | Issue |
 |---|---|---|---|
 | UK AI Security Institute, Inspect | AI safety | model_graded_qa with custom instructions read "GRADE: Cannot determine" as correct | [#6819](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6819) |
-| Giskard | LLM evaluation | FnCheck / from_fn raised TypeError when a check returned a NumPy boolean. Fixed in [#3006](https://github.com/Giskard-AI/giskard-oss/pull/3006) by another contributor before my PR was ready | [#3005](https://github.com/Giskard-AI/giskard-oss/issues/3005) |
+| Giskard | LLM evaluation | FnCheck / from_fn raised TypeError when a check returned a NumPy boolean | [#3005](https://github.com/Giskard-AI/giskard-oss/issues/3005) |
 | EleutherAI lm-evaluation-harness | LLM evaluation | gsm8k majority vote counted invalid answers and split "1,000" from "1000" | [#4678](https://github.com/EleutherAI/lm-evaluation-harness/issues/4678) |
 | CrewAI | AI agents | A `None` tool argument reached the tool as the text "None" | [#9879](https://github.com/crewAIInc/crewAI/issues/9879) |
 | CrewAI | AI agents | Tool instructions showed optional arguments as required | [#9882](https://github.com/crewAIInc/crewAI/issues/9882) |
 | Snowflake Snowpark | Data tooling | Local testing gave wrong results for DATEDIFF, MOD, SMALLINT and decimals | [#4561](https://github.com/snowflakedb/snowpark-python/issues/4561), [#4562](https://github.com/snowflakedb/snowpark-python/issues/4562), [#4563](https://github.com/snowflakedb/snowpark-python/issues/4563), [#4564](https://github.com/snowflakedb/snowpark-python/issues/4564) |
 | Cloudflare workers-sdk | Developer tooling | `wrangler dev` ignored edits to `.dev.vars` while running | [#17157](https://github.com/cloudflare/workers-sdk/issues/17157) |
+
+## Bugs other contributors also fixed
+
+After I reported these, other contributors opened their own fixes too. One has been merged; the rest are still under review alongside mine.
+
+- **Giskard** [#3005](https://github.com/Giskard-AI/giskard-oss/issues/3005): fixed in [#3006](https://github.com/Giskard-AI/giskard-oss/pull/3006) by another contributor (merged).
+- **Giskard** [#3002](https://github.com/Giskard-AI/giskard-oss/issues/3002): another fix in [#3003](https://github.com/Giskard-AI/giskard-oss/pull/3003); mine is [#3013](https://github.com/Giskard-AI/giskard-oss/pull/3013).
+- **Ragas** [#3184](https://github.com/vibrantlabsai/ragas/issues/3184): another fix in [#3187](https://github.com/vibrantlabsai/ragas/pull/3187); mine is [#3185](https://github.com/vibrantlabsai/ragas/pull/3185).
+- **Hugging Face lighteval** [#1543](https://github.com/huggingface/lighteval/issues/1543): another fix in [#1544](https://github.com/huggingface/lighteval/pull/1544); mine is [#1547](https://github.com/huggingface/lighteval/pull/1547).
+- **EleutherAI lm-evaluation-harness** [#4678](https://github.com/EleutherAI/lm-evaluation-harness/issues/4678): another fix in [#4679](https://github.com/EleutherAI/lm-evaluation-harness/pull/4679); mine is [#4684](https://github.com/EleutherAI/lm-evaluation-harness/pull/4684).
+- **DeepEval** [#3822](https://github.com/confident-ai/deepeval/issues/3822): another fix in [#3826](https://github.com/confident-ai/deepeval/pull/3826); mine is [#3825](https://github.com/confident-ai/deepeval/pull/3825).
+- **CrewAI** [#9882](https://github.com/crewAIInc/crewAI/issues/9882): another fix in [#9887](https://github.com/crewAIInc/crewAI/pull/9887); mine is [#9971](https://github.com/crewAIInc/crewAI/pull/9971).
+- **CrewAI** [#9879](https://github.com/crewAIInc/crewAI/issues/9879): another fix in [#9889](https://github.com/crewAIInc/crewAI/pull/9889); mine is [#9990](https://github.com/crewAIInc/crewAI/pull/9990).
+- **LiteLLM** [#54860](https://github.com/BerriAI/litellm/issues/54860): another fix in [#54863](https://github.com/BerriAI/litellm/pull/54863); mine is [#54864](https://github.com/BerriAI/litellm/pull/54864).
+- **TruLens** [#3119](https://github.com/truera/trulens/issues/3119): fix in [#3120](https://github.com/truera/trulens/pull/3120) by another contributor.
+- **W&B Weave** [#8116](https://github.com/wandb/weave/issues/8116): fix in [#8117](https://github.com/wandb/weave/pull/8117) by another contributor.
 
 Security research: responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.
 
