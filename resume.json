@@ -117,7 +117,7 @@
     },
     {
       "name": "Security research",
-      "description": "Filed 4 vulnerability reports on HackerOne: 2 found independently but already reported by others, 2 under review. Also sent private disclosures to vendor security teams."
+      "description": "Responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending."
     },
     {
       "name": "Server and application monitoring",

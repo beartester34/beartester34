@@ -30,17 +30,17 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | bunny.net Token Authentication | CDN tooling | README had the signing message order wrong | [#26](https://github.com/BunnyWay/BunnyCDN.TokenAuthentication/pull/26) | Under review |
 | bunny.net Terraform provider | Infrastructure | Secret attributes not marked sensitive | [#108](https://github.com/BunnyWay/terraform-provider-bunnynet/pull/108) | Under review |
 | sbi | Statistics | z-scoring bug with independent priors | [#2226](https://github.com/sbi-dev/sbi/pull/2226) | Under review |
-| inspect_ai | — | fix: custom-instruction model grading no longer scores non-grade verdicts like "GRADE: Cannot determine" as correct | [#6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834) | Merged |
-| evidently | — | Fix ContextRelevance score grouping for unsorted or duplicate indexes | [#2008](https://github.com/evidentlyai/evidently/pull/2008) | Under review |
-| trulens | — | fix(feedback): keep few-shot examples when generate_system_prompt uses the default prompt | [#3121](https://github.com/truera/trulens/pull/3121) | Under review |
-| crewAI | — | fix(tools): preserve original nullability in ReAct prompts | [#9971](https://github.com/crewAIInc/crewAI/pull/9971) | Under review |
-| lm-evaluation-harness | — | Add normalized GSM8K self-consistency variants | [#4684](https://github.com/EleutherAI/lm-evaluation-harness/pull/4684) | Under review |
-| opik | — | [issue-9889] [SDK] fix: keep the model, id and created of streamed Azure OpenAI calls | [#9890](https://github.com/comet-ml/opik/pull/9890) | Under review |
-| giskard-oss | — | fix(checks): return ERROR for collection inputs in SemanticSimilarity | [#3013](https://github.com/Giskard-AI/giskard-oss/pull/3013) | Under review |
-| crewAI | — | fix(deps): bump json-repair so bare None in ReAct tool input stays None | [#9990](https://github.com/crewAIInc/crewAI/pull/9990) | Under review |
-| lighteval | — | Fix integer and multi-digit verdicts in the Swiss legal and MixEval freeform judges | [#1547](https://github.com/huggingface/lighteval/pull/1547) | Under review |
-| ragas | — | fix(metrics): support datacompy >= 1.0 in DataCompyScore | [#3185](https://github.com/vibrantlabsai/ragas/pull/3185) | Under review |
-| snowpark-python | — | NO-SNOW: Fix local testing integer overflow for ShortType and ByteType | [#4570](https://github.com/snowflakedb/snowpark-python/pull/4570) | Under review |
+| UK AI Security Institute, Inspect | AI safety | Model grading with custom instructions scored non-grade verdicts like "GRADE: Cannot determine" as correct | [#6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834) | Merged |
+| Evidently | LLM evaluation | ContextRelevance put scores on the wrong rows when the index was unsorted or had duplicates | [#2008](https://github.com/evidentlyai/evidently/pull/2008) | Under review |
+| TruLens | LLM evaluation | Few-shot examples were dropped when the default system prompt was used | [#3121](https://github.com/truera/trulens/pull/3121) | Under review |
+| CrewAI | AI agents | ReAct prompts showed optional tool arguments as required | [#9971](https://github.com/crewAIInc/crewAI/pull/9971) | Under review |
+| EleutherAI lm-evaluation-harness | LLM evaluation | GSM8K self-consistency voted on raw answers ("1,000" vs "1000"); adds normalized variants | [#4684](https://github.com/EleutherAI/lm-evaluation-harness/pull/4684) | Under review |
+| Opik | LLM evaluation | Streamed Azure OpenAI traces lost their model, id and created | [#9890](https://github.com/comet-ml/opik/pull/9890) | Under review |
+| Giskard | LLM evaluation | SemanticSimilarity check didn't return ERROR for collection inputs | [#3013](https://github.com/Giskard-AI/giskard-oss/pull/3013) | Under review |
+| CrewAI | AI agents | A bare None in ReAct tool input reached the tool as the text "None" | [#9990](https://github.com/crewAIInc/crewAI/pull/9990) | Under review |
+| Hugging Face lighteval | LLM evaluation | Swiss legal and MixEval judges misread integer and multi-digit verdicts | [#1547](https://github.com/huggingface/lighteval/pull/1547) | Under review |
+| Ragas | LLM evaluation | DataCompyScore failed with datacompy 1.0 and later | [#3185](https://github.com/vibrantlabsai/ragas/pull/3185) | Under review |
+| Snowflake Snowpark | Data tooling | Local testing overflowed integers for ShortType and ByteType | [#4570](https://github.com/snowflakedb/snowpark-python/pull/4570) | Under review |
 
 ## Bugs reported (selected)
 
@@ -53,6 +53,6 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | Snowflake Snowpark | Data tooling | Local testing gave wrong results for DATEDIFF, MOD, SMALLINT and decimals | [#4561](https://github.com/snowflakedb/snowpark-python/issues/4561), [#4562](https://github.com/snowflakedb/snowpark-python/issues/4562), [#4563](https://github.com/snowflakedb/snowpark-python/issues/4563), [#4564](https://github.com/snowflakedb/snowpark-python/issues/4564) |
 | Cloudflare workers-sdk | Developer tooling | `wrangler dev` ignored edits to `.dev.vars` while running | [#17157](https://github.com/cloudflare/workers-sdk/issues/17157) |
 
-Security research: 4 vulnerability reports filed on HackerOne (2 found independently but already reported by others, 2 under review), plus private disclosures to vendor security teams. No details are shared while fixes are pending.
+Security research: responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.
 
 Last updated: 1 December 2026.
