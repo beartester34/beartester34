@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**33 pull requests and 43 bug reports across 25 projects.**
+**38 pull requests and 45 bug reports across 31 projects.**
 
 ## Pull requests
 
@@ -24,7 +24,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | LangChain openevals | LLM evaluation | JSON-match rubric schema missing required fields | [#330](https://github.com/langchain-ai/openevals/pull/330) | Under review |
 | Braintrust autoevals | LLM evaluation | ExactMatch docs gave the wrong key-order result | [#285](https://github.com/braintrustdata/autoevals/pull/285) | Under review |
 | W&B Weave | ML tooling | Summarisation scorer crashed on empty output | [#8115](https://github.com/wandb/weave/pull/8115) | Under review |
-| Haystack | LLM evaluation | Faithfulness evaluator didn't validate statement scores | [#13978](https://github.com/deepset-ai/haystack/pull/13978) | Under review |
+| Haystack | LLM evaluation | Faithfulness evaluator didn't validate statement scores | [#13978](https://github.com/deepset-ai/haystack/pull/13978) | Closed |
 | LiteLLM | AI gateway | Azure server errors skipped the configured retries | [#54864](https://github.com/BerriAI/litellm/pull/54864) | Under review |
 | bunny.net Token Authentication | CDN tooling | Node.js signer sorted parameters differently from the other signers | [#25](https://github.com/BunnyWay/BunnyCDN.TokenAuthentication/pull/25) | Under review |
 | bunny.net Token Authentication | CDN tooling | README had the signing message order wrong | [#26](https://github.com/BunnyWay/BunnyCDN.TokenAuthentication/pull/26) | Under review |
@@ -41,6 +41,11 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | Hugging Face lighteval | LLM evaluation | Swiss legal and MixEval judges misread integer and multi-digit verdicts | [#1547](https://github.com/huggingface/lighteval/pull/1547) | Under review |
 | Ragas | LLM evaluation | DataCompyScore failed with datacompy 1.0 and later | [#3185](https://github.com/vibrantlabsai/ragas/pull/3185) | Under review |
 | Snowflake Snowpark | Data tooling | Local testing overflowed integers for ShortType and ByteType | [#4570](https://github.com/snowflakedb/snowpark-python/pull/4570) | Under review |
+| awesome-honeypots | — | Add Bear Builds Honeynet dataset under Data Tools | [#187](https://github.com/paralax/awesome-honeypots/pull/187) | Under review |
+| awesome-threat-intelligence | — | Add Bear Builds Honeynet to Sources | [#530](https://github.com/hslatman/awesome-threat-intelligence/pull/530) | Under review |
+| apd-core | — | Add Bear Builds Honeynet under CyberSecurity | [#1295](https://github.com/awesomedata/apd-core/pull/1295) | Under review |
+| awesome-mcp-security | — | Add Bear Builds Honeynet (MCP honeypot data) to Other Useful Resources | [#493](https://github.com/Puliczek/awesome-mcp-security/pull/493) | Closed |
+| awesome-security-hardening | — | Add New VPS? Do this. under GNU/Linux | [#230](https://github.com/decalage2/awesome-security-hardening/pull/230) | Under review |
 
 ## Bugs reported (selected)
 
@@ -72,4 +77,4 @@ After I reported these, other contributors opened their own fixes too. One has b
 
 Security research: responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.
 
-Last updated: 1 December 2026.
+Last updated: 2 December 2026.
