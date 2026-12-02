@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://scholar.google.com/citations?user=VpPnlZ8AAAAJ"><img src="assets/scholar.svg" alt="Google Scholar"></a>
   <a href="https://orcid.org/0009-0000-2794-9388"><img src="assets/orcid.svg" alt="ORCID"></a>
-  <a href="https://sunny.firstlightdog.com"><img src="assets/about.svg" alt="About me"></a>
+  <a href="https://beartester34.github.io"><img src="assets/about.svg" alt="About me"></a>
   <a href="https://sunny.firstlightdog.com/contact/"><img src="assets/contact.svg" alt="Contact"></a>
 </p>
 
