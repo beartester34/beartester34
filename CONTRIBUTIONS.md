@@ -19,7 +19,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | TruLens | LLM evaluation | Agreement grade read on the wrong scale | [#3105](https://github.com/truera/trulens/pull/3105) | Merged |
 | TruLens | LLM evaluation | Agreement prompt sent unfilled; empty answers scored 1.0 | [#3107](https://github.com/truera/trulens/pull/3107) | Under review |
 | TruLens | LLM evaluation | Agreement check asked for its reference answer without the question | [#3111](https://github.com/truera/trulens/pull/3111) | Merged |
-| TruLens | LLM evaluation | Groundedness dropped an answer that was just a number | [#3114](https://github.com/truera/trulens/pull/3114) | Under review |
+| TruLens | LLM evaluation | Groundedness dropped an answer that was just a number | [#3114](https://github.com/truera/trulens/pull/3114) | Merged |
 | Opik | LLM evaluation | G-Eval reason parsing failed on wrapped JSON | [#9777](https://github.com/comet-ml/opik/pull/9777) | Merged |
 | LangChain openevals | LLM evaluation | JSON-match rubric schema missing required fields | [#330](https://github.com/langchain-ai/openevals/pull/330) | Under review |
 | Braintrust autoevals | LLM evaluation | ExactMatch docs gave the wrong key-order result | [#285](https://github.com/braintrustdata/autoevals/pull/285) | Under review |

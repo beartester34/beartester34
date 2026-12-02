@@ -41,6 +41,7 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 - **[TruLens #3105](https://github.com/truera/trulens/pull/3105)** — the agreement grade was read on the wrong scale.
 - **[TruLens #3111](https://github.com/truera/trulens/pull/3111)** — the agreement check asked for its reference answer without the question.
 - **[TruLens #3121](https://github.com/truera/trulens/pull/3121)** — few-shot examples were dropped when the default system prompt was used.
+- **[TruLens #3114](https://github.com/truera/trulens/pull/3114)** — groundedness dropped an answer that was just a number.
 - **[bunny.net Terraform provider #108](https://github.com/BunnyWay/terraform-provider-bunnynet/pull/108)** — secret attributes weren't marked sensitive; shipped in v0.21.0.
 
 ## 🟡 Under review
