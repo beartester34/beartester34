@@ -38,6 +38,9 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 - **[Inspect #6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834)** — model grading with custom instructions counted "GRADE: Cannot determine" as correct.
 - **[Opik #9777](https://github.com/comet-ml/opik/pull/9777)** — G-Eval failed to read its reason when the JSON came wrapped.
 - **[Opik #9890](https://github.com/comet-ml/opik/pull/9890)** — streamed Azure OpenAI traces lost their model, id and created.
+- **[TruLens #3105](https://github.com/truera/trulens/pull/3105)** — the agreement grade was read on the wrong scale.
+- **[TruLens #3111](https://github.com/truera/trulens/pull/3111)** — the agreement check asked for its reference answer without the question.
+- **[TruLens #3121](https://github.com/truera/trulens/pull/3121)** — few-shot examples were dropped when the default system prompt was used.
 - **[bunny.net Terraform provider #108](https://github.com/BunnyWay/terraform-provider-bunnynet/pull/108)** — secret attributes weren't marked sensitive; shipped in v0.21.0.
 
 ## 🟡 Under review

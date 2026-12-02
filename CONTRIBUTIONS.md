@@ -16,9 +16,9 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | Ragas | LLM evaluation | Concurrent judge calls sent each other's number of completions | [#3167](https://github.com/vibrantlabsai/ragas/pull/3167) | Under review |
 | Ragas | Test-set generation | Single-hop questions all came from the first document | [#3166](https://github.com/vibrantlabsai/ragas/pull/3166) | Under review |
 | Ragas | Test-set generation | Email extractor regex slowed down badly on long input | [#3170](https://github.com/vibrantlabsai/ragas/pull/3170) | Under review |
-| TruLens | LLM evaluation | Agreement grade read on the wrong scale | [#3105](https://github.com/truera/trulens/pull/3105) | Under review |
+| TruLens | LLM evaluation | Agreement grade read on the wrong scale | [#3105](https://github.com/truera/trulens/pull/3105) | Merged |
 | TruLens | LLM evaluation | Agreement prompt sent unfilled; empty answers scored 1.0 | [#3107](https://github.com/truera/trulens/pull/3107) | Under review |
-| TruLens | LLM evaluation | Agreement check asked for its reference answer without the question | [#3111](https://github.com/truera/trulens/pull/3111) | Under review |
+| TruLens | LLM evaluation | Agreement check asked for its reference answer without the question | [#3111](https://github.com/truera/trulens/pull/3111) | Merged |
 | TruLens | LLM evaluation | Groundedness dropped an answer that was just a number | [#3114](https://github.com/truera/trulens/pull/3114) | Under review |
 | Opik | LLM evaluation | G-Eval reason parsing failed on wrapped JSON | [#9777](https://github.com/comet-ml/opik/pull/9777) | Merged |
 | LangChain openevals | LLM evaluation | JSON-match rubric schema missing required fields | [#330](https://github.com/langchain-ai/openevals/pull/330) | Under review |
@@ -32,7 +32,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | sbi | Statistics | z-scoring bug with independent priors | [#2226](https://github.com/sbi-dev/sbi/pull/2226) | Under review |
 | UK AI Security Institute, Inspect | AI safety | Model grading with custom instructions scored non-grade verdicts like "GRADE: Cannot determine" as correct | [#6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834) | Merged |
 | Evidently | LLM evaluation | ContextRelevance put scores on the wrong rows when the index was unsorted or had duplicates | [#2008](https://github.com/evidentlyai/evidently/pull/2008) | Under review |
-| TruLens | LLM evaluation | Few-shot examples were dropped when the default system prompt was used | [#3121](https://github.com/truera/trulens/pull/3121) | Under review |
+| TruLens | LLM evaluation | Few-shot examples were dropped when the default system prompt was used | [#3121](https://github.com/truera/trulens/pull/3121) | Merged |
 | CrewAI | AI agents | ReAct prompts showed optional tool arguments as required | [#9971](https://github.com/crewAIInc/crewAI/pull/9971) | Under review |
 | EleutherAI lm-evaluation-harness | LLM evaluation | GSM8K self-consistency voted on raw answers ("1,000" vs "1000"); adds normalized variants | [#4684](https://github.com/EleutherAI/lm-evaluation-harness/pull/4684) | Under review |
 | Opik | LLM evaluation | Streamed Azure OpenAI traces lost their model, id and created | [#9890](https://github.com/comet-ml/opik/pull/9890) | Merged |
