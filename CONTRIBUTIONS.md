@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**38 pull requests and 45 bug reports across 31 projects.**
+**49 pull requests and 55 bug reports across 33 projects.**
 
 ## Pull requests
 
@@ -46,6 +46,17 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | apd-core | — | Add Bear Builds Honeynet under CyberSecurity | [#1295](https://github.com/awesomedata/apd-core/pull/1295) | Under review |
 | awesome-mcp-security | — | Add Bear Builds Honeynet (MCP honeypot data) to Other Useful Resources | [#493](https://github.com/Puliczek/awesome-mcp-security/pull/493) | Closed |
 | awesome-security-hardening | — | Add New VPS? Do this. under GNU/Linux | [#230](https://github.com/decalage2/awesome-security-hardening/pull/230) | Under review |
+| control-arena | — | fix(bigcodebench): stop submitted code forging scorer results | [#990](https://github.com/UKGovernmentBEIS/control-arena/pull/990) | Under review |
+| trulens | — | fix(feedback): strip echoed '0 or 1' and bracketed scales from ratings | [#3126](https://github.com/truera/trulens/pull/3126) | Under review |
+| trulens | — | fix(feedback): keep literal braces in custom criteria and instructions | [#3128](https://github.com/truera/trulens/pull/3128) | Under review |
+| trulens | — | fix(feedback): keep COT markers in user text out of the template swap | [#3130](https://github.com/truera/trulens/pull/3130) | Under review |
+| trulens | — | fix(feedback): pair list arguments by position under ZIP in OTEL feedback calls | [#3132](https://github.com/truera/trulens/pull/3132) | Under review |
+| trulens | — | fix(litellm): keep non-JSON replies whole in LiteLLM reasoning sanitizer | [#3134](https://github.com/truera/trulens/pull/3134) | Under review |
+| trulens | — | fix(benchmark): keep chunk scores in chunk order and confidences aligned | [#3136](https://github.com/truera/trulens/pull/3136) | Under review |
+| trulens | — | fix(cortex): drop the reasoning_effort argument Cortex does not accept | [#3138](https://github.com/truera/trulens/pull/3138) | Under review |
+| trulens | — | fix(dashboard): compare only each metric's own columns when metric names share a prefix | [#3140](https://github.com/truera/trulens/pull/3140) | Under review |
+| falcon-mcp | — | fix(modules/discover): group caller filter inside the entity_type scope | [#607](https://github.com/CrowdStrike/falcon-mcp/pull/607) | Under review |
+| mcp-neo4j | — | cypher: reject LOAD CSV in read-only mode | [#309](https://github.com/neo4j-contrib/mcp-neo4j/pull/309) | Under review |
 
 ## Bugs reported (selected)
 
@@ -77,4 +88,4 @@ After I reported these, other contributors opened their own fixes too. Two have 
 
 Security research: responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.
 
-Last updated: 2 December 2026.
+Last updated: 3 December 2026.
