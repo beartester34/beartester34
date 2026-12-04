@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**49 pull requests and 55 bug reports across 33 projects.**
+**51 pull requests and 58 bug reports across 35 projects.**
 
 ## Pull requests
 
@@ -57,6 +57,8 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | trulens | — | fix(dashboard): compare only each metric's own columns when metric names share a prefix | [#3140](https://github.com/truera/trulens/pull/3140) | Under review |
 | falcon-mcp | — | fix(modules/discover): group caller filter inside the entity_type scope | [#607](https://github.com/CrowdStrike/falcon-mcp/pull/607) | Under review |
 | mcp-neo4j | — | cypher: reject LOAD CSV in read-only mode | [#309](https://github.com/neo4j-contrib/mcp-neo4j/pull/309) | Under review |
+| securedrop-workstation | — | Keep sd-workstation catch-all denies during the 1.10 upgrade | [#2033](https://github.com/freedomofpress/securedrop-workstation/pull/2033) | Under review |
+| trulens | — | fix(dashboard): compare filter columns directly instead of with eval() | [#3150](https://github.com/truera/trulens/pull/3150) | Under review |
 
 ## Bugs reported (selected)
 
@@ -88,4 +90,4 @@ After I reported these, other contributors opened their own fixes too. Two have 
 
 Security research: responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.
 
-Last updated: 3 December 2026.
+Last updated: 4 December 2026.
