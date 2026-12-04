@@ -11,7 +11,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | UK AI Security Institute, control-arena | AI safety | A ratio's denominator was read as the score (11/10 recorded as 10) | [#970](https://github.com/UKGovernmentBEIS/control-arena/pull/970) | Under review |
 | UK AI Security Institute, control-arena | AI safety | git_diff_monitor crashed on "8/10" and accepted out-of-range scores | [#971](https://github.com/UKGovernmentBEIS/control-arena/pull/971) | Under review |
 | DeepEval | LLM evaluation | Strict-mode judge accepted off-scale scores | [#3773](https://github.com/confident-ai/deepeval/pull/3773) | Under review |
-| DeepEval | LLM evaluation | User task not found when the assistant speaks first | [#3825](https://github.com/confident-ai/deepeval/pull/3825) | Under review |
+| DeepEval | LLM evaluation | User task not found when the assistant speaks first | [#3825](https://github.com/confident-ai/deepeval/pull/3825) | Merged |
 | Ragas | LLM evaluation | Numeric and ranking metrics accepted judge scores outside the allowed range | [#3151](https://github.com/vibrantlabsai/ragas/pull/3151) | Under review |
 | Ragas | LLM evaluation | Concurrent judge calls sent each other's number of completions | [#3167](https://github.com/vibrantlabsai/ragas/pull/3167) | Under review |
 | Ragas | Test-set generation | Single-hop questions all came from the first document | [#3166](https://github.com/vibrantlabsai/ragas/pull/3166) | Under review |
@@ -81,7 +81,7 @@ After I reported these, other contributors opened their own fixes too. Two have 
 - **Ragas** [#3184](https://github.com/vibrantlabsai/ragas/issues/3184): another fix in [#3187](https://github.com/vibrantlabsai/ragas/pull/3187); mine is [#3185](https://github.com/vibrantlabsai/ragas/pull/3185).
 - **Hugging Face lighteval** [#1543](https://github.com/huggingface/lighteval/issues/1543): another fix in [#1544](https://github.com/huggingface/lighteval/pull/1544); mine is [#1547](https://github.com/huggingface/lighteval/pull/1547).
 - **EleutherAI lm-evaluation-harness** [#4678](https://github.com/EleutherAI/lm-evaluation-harness/issues/4678): another fix in [#4679](https://github.com/EleutherAI/lm-evaluation-harness/pull/4679); mine is [#4684](https://github.com/EleutherAI/lm-evaluation-harness/pull/4684).
-- **DeepEval** [#3822](https://github.com/confident-ai/deepeval/issues/3822): another fix in [#3826](https://github.com/confident-ai/deepeval/pull/3826); mine is [#3825](https://github.com/confident-ai/deepeval/pull/3825).
+- **DeepEval** [#3822](https://github.com/confident-ai/deepeval/issues/3822): another contributor also opened [#3826](https://github.com/confident-ai/deepeval/pull/3826); mine, [#3825](https://github.com/confident-ai/deepeval/pull/3825), was the one merged and closed the issue.
 - **CrewAI** [#9882](https://github.com/crewAIInc/crewAI/issues/9882): another fix in [#9887](https://github.com/crewAIInc/crewAI/pull/9887); mine is [#9971](https://github.com/crewAIInc/crewAI/pull/9971).
 - **CrewAI** [#9879](https://github.com/crewAIInc/crewAI/issues/9879): another fix in [#9889](https://github.com/crewAIInc/crewAI/pull/9889); mine is [#9990](https://github.com/crewAIInc/crewAI/pull/9990).
 - **LiteLLM** [#54860](https://github.com/BerriAI/litellm/issues/54860): another fix in [#54863](https://github.com/BerriAI/litellm/pull/54863); mine is [#54864](https://github.com/BerriAI/litellm/pull/54864).
