@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**51 pull requests and 58 bug reports across 35 projects.**
+**64 pull requests and 67 bug reports across 42 projects.**
 
 ## Pull requests
 
@@ -59,6 +59,19 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | mcp-neo4j | — | cypher: reject LOAD CSV in read-only mode | [#309](https://github.com/neo4j-contrib/mcp-neo4j/pull/309) | Under review |
 | securedrop-workstation | — | Keep sd-workstation catch-all denies during the 1.10 upgrade | [#2033](https://github.com/freedomofpress/securedrop-workstation/pull/2033) | Under review |
 | trulens | — | fix(dashboard): compare filter columns directly instead of with eval() | [#3150](https://github.com/truera/trulens/pull/3150) | Under review |
+| dangerzone | — | Keep the original document when archiving it and writing the safe PDF to the same path | [#1628](https://github.com/freedomofpress/dangerzone/pull/1628) | Under review |
+| promptfoo | — | fix(providers): accept function.strict in portable Gemini OpenAI tools | [#12806](https://github.com/promptfoo/promptfoo/pull/12806) | Under review |
+| promptfoo | — | fix(providers): pass custom nunjucks filters in simulated-user | [#12808](https://github.com/promptfoo/promptfoo/pull/12808) | Under review |
+| promptfoo | — | fix(security): redact ElevenLabs xi_api_key in debug logs | [#12809](https://github.com/promptfoo/promptfoo/pull/12809) | Under review |
+| evalscope | — | fix(benchmarks): read bold ANSWER lines in DROP, VQAv2 and SLAKE | [#2327](https://github.com/modelscope/evalscope/pull/2327) | Under review |
+| evalscope | — | fix(perf): exclude fully failed runs from SLA percentile and TPOT metrics | [#2329](https://github.com/modelscope/evalscope/pull/2329) | Under review |
+| evalscope | — | fix(air-bench): read only a standalone choice letter after "answer" | [#2331](https://github.com/modelscope/evalscope/pull/2331) | Under review |
+| promptfoo | — | fix(providers): scope xAI video download headers | [#12812](https://github.com/promptfoo/promptfoo/pull/12812) | Under review |
+| nginx | — | HTTP/3: reject empty header field names | [#2090](https://github.com/nginx/nginx/pull/2090) | Under review |
+| nginx-tests | — | Tests: added HTTP/3 test for empty header name | [#215](https://github.com/nginx/nginx-tests/pull/215) | Under review |
+| arcade-mcp | — | fix(arcade-core): pass a tool argument named `context` to the tool instead of failing the call | [#1070](https://github.com/ArcadeAI/arcade-mcp/pull/1070) | Under review |
+| arcade-mcp | — | fix(arcade-tdk): read a Unix-time `x-ratelimit-reset` as the time left until the reset | [#1072](https://github.com/ArcadeAI/arcade-mcp/pull/1072) | Under review |
+| .github | — | SECURITY.md lists a mailbox that no longer accepts reports | [#121](https://github.com/cloudflare/.github/pull/121) | Under review |
 
 ## Bugs reported (selected)
 
@@ -90,4 +103,4 @@ After I reported these, other contributors opened their own fixes too. Two have 
 
 Security research: responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.
 
-Last updated: 4 December 2026.
+Last updated: 5 December 2026.
