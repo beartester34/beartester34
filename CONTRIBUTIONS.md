@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**64 pull requests and 67 bug reports across 42 projects.**
+**69 pull requests and 69 bug reports across 45 projects.**
 
 ## Pull requests
 
@@ -72,6 +72,11 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | arcade-mcp | — | fix(arcade-core): pass a tool argument named `context` to the tool instead of failing the call | [#1070](https://github.com/ArcadeAI/arcade-mcp/pull/1070) | Under review |
 | arcade-mcp | — | fix(arcade-tdk): read a Unix-time `x-ratelimit-reset` as the time left until the reset | [#1072](https://github.com/ArcadeAI/arcade-mcp/pull/1072) | Under review |
 | .github | — | SECURITY.md lists a mailbox that no longer accepts reports | [#121](https://github.com/cloudflare/.github/pull/121) | Under review |
+| OSWorld | — | fix(agents): parse accessibility-tree geometry without eval() | [#737](https://github.com/xlang-ai/OSWorld/pull/737) | Under review |
+| OSWorld | — | fix(metrics): reject unsafe tar members in compare_archive | [#738](https://github.com/xlang-ai/OSWorld/pull/738) | Under review |
+| weave | — | fix(weave): keep model output and other scores when one scorer raises | [#8128](https://github.com/wandb/weave/pull/8128) | Under review |
+| adk-python | — | fix(artifacts): keep GcsArtifactService scopes separate when ids contain '/' | [#8538](https://github.com/google/adk-python/pull/8538) | Under review |
+| awesome-mcp-security | — | Add MCP honeypot write-up (A year of running a honeypot, five weeks of MCP) | [#525](https://github.com/Puliczek/awesome-mcp-security/pull/525) | Under review |
 
 ## Bugs reported (selected)
 
@@ -103,4 +108,4 @@ After I reported these, other contributors opened their own fixes too. Two have 
 
 Security research: responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.
 
-Last updated: 5 December 2026.
+Last updated: 6 December 2026.
