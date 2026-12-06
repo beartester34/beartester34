@@ -82,6 +82,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 
 | Project | Area | What was wrong | Issue |
 |---|---|---|---|
+| pip | Python packaging | Hashes given on several lines for one package are checked inconsistently; the result depends on line order (under discussion) | [#14486](https://github.com/pypa/pip/issues/14486) |
 | UK AI Security Institute, Inspect | AI safety | model_graded_qa with custom instructions read "GRADE: Cannot determine" as correct | [#6819](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6819) |
 | Giskard | LLM evaluation | FnCheck / from_fn raised TypeError when a check returned a NumPy boolean | [#3005](https://github.com/Giskard-AI/giskard-oss/issues/3005) |
 | EleutherAI lm-evaluation-harness | LLM evaluation | gsm8k majority vote counted invalid answers and split "1,000" from "1000" | [#4678](https://github.com/EleutherAI/lm-evaluation-harness/issues/4678) |

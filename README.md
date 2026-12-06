@@ -50,6 +50,7 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 
 - **[control-arena #970](https://github.com/UKGovernmentBEIS/control-arena/pull/970)** — a score ratio was read as its denominator, so 11/10 was recorded as 10.
 - **[lm-evaluation-harness #4684](https://github.com/EleutherAI/lm-evaluation-harness/pull/4684)** — GSM8K majority votes split "1,000" and "1000".
+- **[pip #14486](https://github.com/pypa/pip/issues/14486)** — hashes given on several lines for one package are checked inconsistently; the result depends on line order. Under discussion with the pip maintainers.
 
 <details>
 <summary><b>More open fixes</b></summary>
