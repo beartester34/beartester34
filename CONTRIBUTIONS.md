@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**69 pull requests and 69 bug reports across 45 projects.**
+**70 pull requests and 71 bug reports across 47 projects.**
 
 ## Pull requests
 
@@ -76,7 +76,8 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | OSWorld | — | fix(metrics): reject unsafe tar members in compare_archive | [#738](https://github.com/xlang-ai/OSWorld/pull/738) | Under review |
 | weave | — | fix(weave): keep model output and other scores when one scorer raises | [#8128](https://github.com/wandb/weave/pull/8128) | Under review |
 | adk-python | — | fix(artifacts): keep GcsArtifactService scopes separate when ids contain '/' | [#8538](https://github.com/google/adk-python/pull/8538) | Under review |
-| awesome-mcp-security | — | Add MCP honeypot write-up (A year of running a honeypot, five weeks of MCP) | [#525](https://github.com/Puliczek/awesome-mcp-security/pull/525) | Under review |
+| awesome-mcp-security | — | Add MCP honeypot write-up (A year of running a honeypot, five weeks of MCP) | [#525](https://github.com/Puliczek/awesome-mcp-security/pull/525) | Merged |
+| PrestaShop | — | Enforce virtual product download limits atomically | [#43781](https://github.com/PrestaShop/PrestaShop/pull/43781) | Under review |
 
 ## Bugs reported (selected)
 
@@ -109,4 +110,4 @@ After I reported these, other contributors opened their own fixes too. Two have 
 
 Security research: responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.
 
-Last updated: 6 December 2026.
+Last updated: 7 December 2026.

@@ -27,6 +27,8 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 | 📄 [**My first preprint**](https://doi.org/10.5281/zenodo.24439010) | Can a language model tell which dog owner reported doing what? | Zenodo |
 | 🐶 [**First Light Dog**](https://firstlightdog.com/) | Guides for owners of diabetic dogs in India. | |
 
+📌 **Listed in [awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security):** my write-up [A year of running a honeypot, five weeks of MCP](https://github.com/beartester34/bearbuilds-honeynet/blob/main/docs/articles/mcp-traffic.md).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beartester34/bearbuilds-honeynet/main/assets/hero-ai-traps-dark.svg">
   <img alt="Daily requests to four emulated AI and developer services from 31 Oct to 28 Nov 2026: Ollama 24,333, Kubernetes API 12,161, Docker Engine API 5,268, MCP server 369." src="https://raw.githubusercontent.com/beartester34/bearbuilds-honeynet/main/assets/hero-ai-traps-light.svg">

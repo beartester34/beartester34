@@ -64,6 +64,15 @@ MERGED_VIA_COMMIT = {
 }
 
 
+# Resource-list repos: a merged link there is a listing, not a code fix.
+LISTING_REPOS = {"awesomedata/apd-core"}
+
+
+def is_listing(item):
+    repo = repo_of(item)
+    return repo in LISTING_REPOS or repo.split("/", 1)[1].lower().startswith("awesome")
+
+
 def status_of(pr):
     if pr.get("html_url") in MERGED_VIA_COMMIT:
         return "Merged"
@@ -79,8 +88,9 @@ def main():
     n_pr, n_is = len(prs), len(issues)
     n_proj = len({repo_of(i) for i in prs + issues})
     by_url = {p["html_url"]: p for p in prs}
-    n_merged = sum(status_of(p) == "Merged" for p in prs)
-    n_open = sum(status_of(p) == "Under review" for p in prs)
+    fixes = [p for p in prs if not is_listing(p)]
+    n_merged = sum(status_of(p) == "Merged" for p in fixes)
+    n_open = sum(status_of(p) == "Under review" for p in fixes)
 
     old_c = open(CONTRIB, encoding="utf-8").read()
     c = re.sub(r"\*\*\d+ pull requests and \d+ bug reports across \d+ projects\.\*\*",
