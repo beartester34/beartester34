@@ -120,8 +120,8 @@ After I reported these, maintainers or other contributors opened their own fixes
 
 Security research: responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.
 
-Credited disclosures:
+Credited disclosures (write-ups in [My security fixes](https://github.com/beartester34/security-fixes)):
 
-- **Upstash Context7** (ctx7 CLI): reported privately that `setup`/`remove --project` could write or delete files outside the project. Fixed in ctx7 0.13.2 and credited in the [release notes](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2).
+- **Upstash Context7** (ctx7 CLI): reported privately that `setup`/`remove --project` could write or delete files outside the project. Fixed in ctx7 0.13.2 and credited in the [release notes](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
 
 Last updated: 8 December 2026.

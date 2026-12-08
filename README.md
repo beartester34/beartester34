@@ -27,6 +27,8 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 | 📄 [**My first preprint**](https://doi.org/10.5281/zenodo.24439010) | Can a language model tell which dog owner reported doing what? | Zenodo |
 | 🐶 [**First Light Dog**](https://firstlightdog.com/) | Guides for owners of diabetic dogs in India. | |
 
+🔐 **[My security fixes](https://github.com/beartester34/security-fixes):** write-ups of security bugs I reported, published once the fix ships. First up: [Upstash Context7 ctx7 `--project` symlinks](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
+
 📌 **Listed in [awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security):** my write-up [A year of running a honeypot, five weeks of MCP](https://github.com/beartester34/bearbuilds-honeynet/blob/main/docs/articles/mcp-traffic.md).
 
 <picture>
