@@ -95,8 +95,9 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 
 ## Bugs other contributors also fixed
 
-After I reported these, other contributors opened their own fixes too. Two have been merged; the rest are still under review alongside mine.
+After I reported these, maintainers or other contributors opened their own fixes too. Three have been merged; the rest are still under review alongside mine.
 
+- **Snowflake Snowpark** [#4562](https://github.com/snowflakedb/snowpark-python/issues/4562): MOD/`%` in local testing now matches Snowflake's truncated remainder for negative numbers. Fixed in [#4612](https://github.com/snowflakedb/snowpark-python/pull/4612) by a Snowflake engineer (merged 8 Dec 2026).
 - **Giskard** [#3005](https://github.com/Giskard-AI/giskard-oss/issues/3005): fixed in [#3006](https://github.com/Giskard-AI/giskard-oss/pull/3006) by another contributor (merged).
 - **Giskard** [#3002](https://github.com/Giskard-AI/giskard-oss/issues/3002): another fix in [#3003](https://github.com/Giskard-AI/giskard-oss/pull/3003); mine is [#3013](https://github.com/Giskard-AI/giskard-oss/pull/3013).
 - **Ragas** [#3184](https://github.com/vibrantlabsai/ragas/issues/3184): another fix in [#3187](https://github.com/vibrantlabsai/ragas/pull/3187); mine is [#3185](https://github.com/vibrantlabsai/ragas/pull/3185).
@@ -111,4 +112,4 @@ After I reported these, other contributors opened their own fixes too. Two have 
 
 Security research: responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.
 
-Last updated: 7 December 2026.
+Last updated: 8 December 2026.
