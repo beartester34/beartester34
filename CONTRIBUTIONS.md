@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**77 pull requests and 72 bug reports across 52 projects.**
+**79 pull requests and 72 bug reports across 53 projects.**
 
 ## Pull requests
 
@@ -64,8 +64,8 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | promptfoo | — | fix(providers): pass custom nunjucks filters in simulated-user | [#12808](https://github.com/promptfoo/promptfoo/pull/12808) | Under review |
 | promptfoo | — | fix(security): redact ElevenLabs xi_api_key in debug logs | [#12809](https://github.com/promptfoo/promptfoo/pull/12809) | Under review |
 | evalscope | — | fix(benchmarks): read bold ANSWER lines in DROP, VQAv2 and SLAKE | [#2327](https://github.com/modelscope/evalscope/pull/2327) | Merged |
-| evalscope | — | fix(perf): exclude fully failed runs from SLA percentile and TPOT metrics | [#2329](https://github.com/modelscope/evalscope/pull/2329) | Under review |
-| evalscope | — | fix(air-bench): read only a standalone choice letter after "answer" | [#2331](https://github.com/modelscope/evalscope/pull/2331) | Under review |
+| evalscope | — | fix(perf): exclude fully failed runs from SLA percentile and TPOT metrics | [#2329](https://github.com/modelscope/evalscope/pull/2329) | Merged |
+| evalscope | — | fix(air-bench): read only a standalone choice letter after "answer" | [#2331](https://github.com/modelscope/evalscope/pull/2331) | Closed |
 | promptfoo | — | fix(providers): scope xAI video download headers | [#12812](https://github.com/promptfoo/promptfoo/pull/12812) | Under review |
 | nginx | — | HTTP/3: reject empty header field names | [#2090](https://github.com/nginx/nginx/pull/2090) | Under review |
 | nginx-tests | — | Tests: added HTTP/3 test for empty header name | [#215](https://github.com/nginx/nginx-tests/pull/215) | Under review |
@@ -85,6 +85,8 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | ghidra | — | CompLzss: probe for 'comp' then 'lzss', the order the header uses | [#10422](https://github.com/NationalSecurityAgency/ghidra/pull/10422) | Under review |
 | ghidra | — | CramFS: keep all 26 bits of the inode offset field | [#10423](https://github.com/NationalSecurityAgency/ghidra/pull/10423) | Under review |
 | ghidra | — | MzLoader: e_cblp of 0 means the last page is full | [#10424](https://github.com/NationalSecurityAgency/ghidra/pull/10424) | Under review |
+| ghidra | — | YAFFS2: shift file_size_high into the upper 32 bits of the file size | [#10425](https://github.com/NationalSecurityAgency/ghidra/pull/10425) | Under review |
+| struts | — | WW-5906 Log rejected cookies and JSON values without the rejected value | [#2222](https://github.com/apache/struts/pull/2222) | Under review |
 
 ## Bugs reported (selected)
 
