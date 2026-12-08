@@ -132,6 +132,8 @@
       "description": "Responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.",
       "highlights": [
         "Credited by Upstash in the Context7 ctx7 0.13.2 release notes for a privately reported issue where `--project` setup/remove could write or delete files outside the project; fix retested on the release.",
+        "Credited by bunny.net in the Terraform provider v0.21.0 changelog (Security fix section) for a privately reported issue: with Terraform logging at INFO, DEBUG or TRACE, the provider wrote credentials such as storage zone and sub-user passwords, pull zone secrets and registry tokens to its logs. Fixed and released 4 days after the report.",
+        "Apache Struts WW-5906 (hardening): reported privately to the Struts security team, who filed a public ticket naming me as reporter; my fix stops rejected cookies and JSON values being logged with their value, and was merged by the Struts PMC.",
         "Publishes write-ups of fixed security bugs in a public repo (My security fixes), with defensive guidance for developers."
       ],
       "url": "https://github.com/beartester34/security-fixes"

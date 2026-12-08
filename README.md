@@ -42,6 +42,7 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 - 🔐 **[Upstash Context7 — ctx7 0.13.2](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2)** — security fix credited to me: `--project` setup/remove could write or delete files outside the project (reported privately, fixed and retested).
 - **[NASA F Prime #6477](https://github.com/nasa/fprime/pull/6477)** — the CFDP manager didn't answer a Class 2 cancel (EOF) with a FIN.
 - 🔐 **[Apache Struts #2222](https://github.com/apache/struts/pull/2222)** — rejected cookies were logged with their value, so session and login tokens could land in application logs. Reported privately to the Struts security team first; they filed it as [WW-5906](https://issues.apache.org/jira/browse/WW-5906) with me as reporter, and the Struts PMC reviewed and merged my fix ([write-up](https://github.com/beartester34/security-fixes/blob/main/2026/struts-cookieinterceptor-logged-cookie-values.md)).
+- 🔐 **[bunny.net Terraform provider v0.21.0](https://github.com/BunnyWay/terraform-provider-bunnynet/blob/main/CHANGELOG.md#0210---2026-12-01)** — security fix credited to me: with Terraform logging at INFO, DEBUG or TRACE, the provider wrote credentials (storage zone and sub-user passwords, pull zone secrets, registry tokens) to its logs. Reported privately; fixed and released 4 days later.
 - **[sbi #2226](https://github.com/sbi-dev/sbi/pull/2226)** — z-scoring broke for MultipleIndependent priors whose parts are all unbounded (simulation-based inference library).
 - **[ModelScope EvalScope #2327](https://github.com/modelscope/evalscope/pull/2327)** — DROP, VQAv2 and SLAKE missed answers written as a bold `Answer:` line, so correct rows lost credit.
 - **[ModelScope EvalScope #2329](https://github.com/modelscope/evalscope/pull/2329)** — perf runs where every request failed still fed the SLA percentile and TPOT numbers, skewing the results.
@@ -54,7 +55,7 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 - **[TruLens #3114](https://github.com/truera/trulens/pull/3114)** — groundedness dropped an answer that was just a number.
   <sub>All four TruLens fixes are in the [TruLens 2.17.0 release notes](https://github.com/truera/trulens/pull/3089), where I'm listed as a new contributor.</sub>
 - **[DeepEval #3825](https://github.com/confident-ai/deepeval/pull/3825)** — multi-turn metrics couldn't find the user's task when the assistant spoke first.
-- **[bunny.net Terraform provider #108](https://github.com/BunnyWay/terraform-provider-bunnynet/pull/108)** — secret attributes weren't marked sensitive; shipped in v0.21.0.
+- **[bunny.net Terraform provider #108](https://github.com/BunnyWay/terraform-provider-bunnynet/pull/108)** — secret attributes weren't marked sensitive (a separate public fix, shipped in the same v0.21.0 release).
 
 ## 🟡 Under review
 
