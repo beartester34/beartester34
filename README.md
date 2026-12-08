@@ -37,6 +37,7 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 
 ## ✅ Merged fixes
 
+- 🔐 **[Upstash Context7 — ctx7 0.13.2](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2)** — security fix credited to me: `--project` setup/remove could write or delete files outside the project (reported privately, fixed and retested).
 - **[NASA F Prime #6477](https://github.com/nasa/fprime/pull/6477)** — the CFDP manager didn't answer a Class 2 cancel (EOF) with a FIN.
 - **[sbi #2226](https://github.com/sbi-dev/sbi/pull/2226)** — z-scoring broke for MultipleIndependent priors whose parts are all unbounded (simulation-based inference library).
 - **[ModelScope EvalScope #2327](https://github.com/modelscope/evalscope/pull/2327)** — DROP, VQAv2 and SLAKE missed answers written as a bold `Answer:` line, so correct rows lost credit.

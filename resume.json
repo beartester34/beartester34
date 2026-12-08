@@ -129,7 +129,10 @@
     },
     {
       "name": "Security research",
-      "description": "Responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending."
+      "description": "Responsible vulnerability disclosures through HackerOne and directly to vendor security teams. No details are shared while fixes are pending.",
+      "highlights": [
+        "Credited by Upstash in the Context7 ctx7 0.13.2 release notes for a privately reported issue where `--project` setup/remove could write or delete files outside the project; fix retested on the release."
+      ]
     },
     {
       "name": "Server and application monitoring",
