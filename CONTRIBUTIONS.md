@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**73 pull requests and 72 bug reports across 51 projects.**
+**77 pull requests and 72 bug reports across 52 projects.**
 
 ## Pull requests
 
@@ -63,7 +63,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | promptfoo | — | fix(providers): accept function.strict in portable Gemini OpenAI tools | [#12806](https://github.com/promptfoo/promptfoo/pull/12806) | Under review |
 | promptfoo | — | fix(providers): pass custom nunjucks filters in simulated-user | [#12808](https://github.com/promptfoo/promptfoo/pull/12808) | Under review |
 | promptfoo | — | fix(security): redact ElevenLabs xi_api_key in debug logs | [#12809](https://github.com/promptfoo/promptfoo/pull/12809) | Under review |
-| evalscope | — | fix(benchmarks): read bold ANSWER lines in DROP, VQAv2 and SLAKE | [#2327](https://github.com/modelscope/evalscope/pull/2327) | Under review |
+| evalscope | — | fix(benchmarks): read bold ANSWER lines in DROP, VQAv2 and SLAKE | [#2327](https://github.com/modelscope/evalscope/pull/2327) | Merged |
 | evalscope | — | fix(perf): exclude fully failed runs from SLA percentile and TPOT metrics | [#2329](https://github.com/modelscope/evalscope/pull/2329) | Under review |
 | evalscope | — | fix(air-bench): read only a standalone choice letter after "answer" | [#2331](https://github.com/modelscope/evalscope/pull/2331) | Under review |
 | promptfoo | — | fix(providers): scope xAI video download headers | [#12812](https://github.com/promptfoo/promptfoo/pull/12812) | Under review |
@@ -79,8 +79,12 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | awesome-mcp-security | — | Add MCP honeypot write-up (A year of running a honeypot, five weeks of MCP) | [#525](https://github.com/Puliczek/awesome-mcp-security/pull/525) | Merged |
 | PrestaShop | — | Enforce virtual product download limits atomically | [#43781](https://github.com/PrestaShop/PrestaShop/pull/43781) | Under review |
 | httpd | — | mod_rewrite: Compare RewriteCond integers of any magnitude | [#1196](https://github.com/apache/httpd/pull/1196) | Under review |
-| fprime | — | CfdpManager: answer a Class 2 EOF (cancel) with a FIN | [#6477](https://github.com/nasa/fprime/pull/6477) | Under review |
+| fprime | — | CfdpManager: answer a Class 2 EOF (cancel) with a FIN | [#6477](https://github.com/nasa/fprime/pull/6477) | Merged |
 | zstd | — | Cap hashLog and ldmHashLog on 32-bit so table sizes fit in size_t | [#5136](https://github.com/meta/zstd/pull/5136) | Under review |
+| ghidra | — | YAFFS2: read each data page of a file from its own offset | [#10421](https://github.com/NationalSecurityAgency/ghidra/pull/10421) | Under review |
+| ghidra | — | CompLzss: probe for 'comp' then 'lzss', the order the header uses | [#10422](https://github.com/NationalSecurityAgency/ghidra/pull/10422) | Under review |
+| ghidra | — | CramFS: keep all 26 bits of the inode offset field | [#10423](https://github.com/NationalSecurityAgency/ghidra/pull/10423) | Under review |
+| ghidra | — | MzLoader: e_cblp of 0 means the last page is full | [#10424](https://github.com/NationalSecurityAgency/ghidra/pull/10424) | Under review |
 
 ## Bugs reported (selected)
 
