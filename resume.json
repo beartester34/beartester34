@@ -110,7 +110,7 @@
     {
       "name": "Open-source fixes for LLM-evaluation and AI tools",
       "url": "https://github.com/beartester34/beartester34/blob/main/CONTRIBUTIONS.md",
-      "description": "Found bugs in other people's open-source projects and sent fixes: 71 pull requests and 71 bug reports across 48 projects, including UK AI Security Institute's control-arena and Inspect, DeepEval, Ragas, TruLens, Opik, LangChain openevals, W&B Weave, Haystack and LiteLLM. Code fixes come with tests. 9 merged, 55 under review.",
+      "description": "Found bugs in other people's open-source projects and sent fixes: 73 pull requests and 72 bug reports across 51 projects, including UK AI Security Institute's control-arena and Inspect, DeepEval, Ragas, TruLens, Opik, LangChain openevals, W&B Weave, Haystack and LiteLLM. Code fixes come with tests. 9 merged, 57 under review.",
       "highlights": [
         "Merged: a fix to the UK AI Security Institute's Inspect (model grading with custom instructions scored non-grade verdicts as correct) and two fixes to Comet Opik (G-Eval JSON parsing, and streamed Azure OpenAI traces losing their model, id and created), four fixes to Snowflake's TruLens (listed as a new contributor in the 2.17.0 release notes), a fix to Confident AI's DeepEval (multi-turn metrics missing the user's task when the assistant speaks first), and a fix to bunny.net's Terraform provider (secret attributes marked sensitive), shipped in v0.21.0. Nine merged fixes in total.",
         "In ControlArena, an invalid score of 11/10 could be recorded as a perfect 10. In DeepEval, a strict binary judge could accept scores outside the allowed range.",

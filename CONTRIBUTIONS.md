@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**71 pull requests and 71 bug reports across 48 projects.**
+**73 pull requests and 72 bug reports across 51 projects.**
 
 ## Pull requests
 
@@ -79,6 +79,8 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | awesome-mcp-security | — | Add MCP honeypot write-up (A year of running a honeypot, five weeks of MCP) | [#525](https://github.com/Puliczek/awesome-mcp-security/pull/525) | Merged |
 | PrestaShop | — | Enforce virtual product download limits atomically | [#43781](https://github.com/PrestaShop/PrestaShop/pull/43781) | Under review |
 | httpd | — | mod_rewrite: Compare RewriteCond integers of any magnitude | [#1196](https://github.com/apache/httpd/pull/1196) | Under review |
+| fprime | — | CfdpManager: answer a Class 2 EOF (cancel) with a FIN | [#6477](https://github.com/nasa/fprime/pull/6477) | Under review |
+| zstd | — | Cap hashLog and ldmHashLog on 32-bit so table sizes fit in size_t | [#5136](https://github.com/meta/zstd/pull/5136) | Under review |
 
 ## Bugs reported (selected)
 
