@@ -27,7 +27,7 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 | 📄 [**My first preprint**](https://doi.org/10.5281/zenodo.24439010) | Can a language model tell which dog owner reported doing what? | Zenodo |
 | 🐶 [**First Light Dog**](https://firstlightdog.com/) | Guides for owners of diabetic dogs in India. | |
 
-🔐 **[My security fixes](https://github.com/beartester34/security-fixes):** write-ups of security bugs I reported, published once the fix ships. First up: [Upstash Context7 ctx7 `--project` symlinks](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
+🔐 **[My security fixes](https://github.com/beartester34/security-fixes):** write-ups of security bugs I reported, published once the fix ships. So far: [Upstash Context7 ctx7 `--project` symlinks](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md) and [Apache Struts cookie values in logs](https://github.com/beartester34/security-fixes/blob/main/2026/struts-cookieinterceptor-logged-cookie-values.md).
 
 📌 **Listed in [awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security):** my write-up [A year of running a honeypot, five weeks of MCP](https://github.com/beartester34/bearbuilds-honeynet/blob/main/docs/articles/mcp-traffic.md).
 
@@ -41,7 +41,7 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 
 - 🔐 **[Upstash Context7 — ctx7 0.13.2](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2)** — security fix credited to me: `--project` setup/remove could write or delete files outside the project (reported privately, fixed and retested).
 - **[NASA F Prime #6477](https://github.com/nasa/fprime/pull/6477)** — the CFDP manager didn't answer a Class 2 cancel (EOF) with a FIN.
-- 🔐 **[Apache Struts #2222](https://github.com/apache/struts/pull/2222)** — rejected cookies were logged with their value, so session and login tokens could land in application logs. Reported privately to the Struts security team first; they filed it as [WW-5906](https://issues.apache.org/jira/browse/WW-5906) with me as reporter, and the Struts PMC reviewed and merged my fix.
+- 🔐 **[Apache Struts #2222](https://github.com/apache/struts/pull/2222)** — rejected cookies were logged with their value, so session and login tokens could land in application logs. Reported privately to the Struts security team first; they filed it as [WW-5906](https://issues.apache.org/jira/browse/WW-5906) with me as reporter, and the Struts PMC reviewed and merged my fix ([write-up](https://github.com/beartester34/security-fixes/blob/main/2026/struts-cookieinterceptor-logged-cookie-values.md)).
 - **[sbi #2226](https://github.com/sbi-dev/sbi/pull/2226)** — z-scoring broke for MultipleIndependent priors whose parts are all unbounded (simulation-based inference library).
 - **[ModelScope EvalScope #2327](https://github.com/modelscope/evalscope/pull/2327)** — DROP, VQAv2 and SLAKE missed answers written as a bold `Answer:` line, so correct rows lost credit.
 - **[ModelScope EvalScope #2329](https://github.com/modelscope/evalscope/pull/2329)** — perf runs where every request failed still fed the SLA percentile and TPOT numbers, skewing the results.
