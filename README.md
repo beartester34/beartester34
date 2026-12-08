@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="CONTRIBUTIONS.md"><img src="https://img.shields.io/badge/open%20source-33%20PRs%20%C2%B7%2043%20bug%20reports%20%C2%B7%2025%20projects-0072B2" alt="33 PRs and 43 bug reports across 25 projects"></a>
+  <a href="CONTRIBUTIONS.md"><img src="https://img.shields.io/badge/open%20source-80%20PRs%20%C2%B7%2072%20bug%20reports%20%C2%B7%2054%20projects-0072B2" alt="80 PRs and 72 bug reports across 54 projects"></a>
   <a href="https://doi.org/10.5281/zenodo.24705488"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24705488.svg" alt="Honeynet DOI"></a>
 </p>
 
@@ -41,6 +41,7 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 
 - 🔐 **[Upstash Context7 — ctx7 0.13.2](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2)** — security fix credited to me: `--project` setup/remove could write or delete files outside the project (reported privately, fixed and retested).
 - **[NASA F Prime #6477](https://github.com/nasa/fprime/pull/6477)** — the CFDP manager didn't answer a Class 2 cancel (EOF) with a FIN.
+- 🔐 **[Apache Struts #2222](https://github.com/apache/struts/pull/2222)** — rejected cookies were logged with their value, so session and login tokens could land in application logs. Reported privately to the Struts security team first; they filed it as [WW-5906](https://issues.apache.org/jira/browse/WW-5906) with me as reporter, and the Struts PMC reviewed and merged my fix.
 - **[sbi #2226](https://github.com/sbi-dev/sbi/pull/2226)** — z-scoring broke for MultipleIndependent priors whose parts are all unbounded (simulation-based inference library).
 - **[ModelScope EvalScope #2327](https://github.com/modelscope/evalscope/pull/2327)** — DROP, VQAv2 and SLAKE missed answers written as a bold `Answer:` line, so correct rows lost credit.
 - **[ModelScope EvalScope #2329](https://github.com/modelscope/evalscope/pull/2329)** — perf runs where every request failed still fed the SLA percentile and TPOT numbers, skewing the results.

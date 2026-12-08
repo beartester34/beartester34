@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**79 pull requests and 72 bug reports across 53 projects.**
+**80 pull requests and 72 bug reports across 54 projects.**
 
 ## Pull requests
 
@@ -86,7 +86,8 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | ghidra | — | CramFS: keep all 26 bits of the inode offset field | [#10423](https://github.com/NationalSecurityAgency/ghidra/pull/10423) | Under review |
 | ghidra | — | MzLoader: e_cblp of 0 means the last page is full | [#10424](https://github.com/NationalSecurityAgency/ghidra/pull/10424) | Under review |
 | ghidra | — | YAFFS2: shift file_size_high into the upper 32 bits of the file size | [#10425](https://github.com/NationalSecurityAgency/ghidra/pull/10425) | Under review |
-| struts | — | WW-5906 Log rejected cookies and JSON values without the rejected value | [#2222](https://github.com/apache/struts/pull/2222) | Under review |
+| Apache Struts | Web framework | Rejected cookies and JSON values were logged with their value, so session and login tokens could reach application logs (WW-5906) | [#2222](https://github.com/apache/struts/pull/2222) | Merged |
+| numbat | — | fix(hook): map Kiro v3 read_file to file.read | [#122](https://github.com/perplexityai/numbat/pull/122) | Under review |
 
 ## Bugs reported (selected)
 
