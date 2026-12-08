@@ -38,6 +38,7 @@ I'm Sunny Raghvendra Singh. I find and fix bugs in LLM-evaluation tools, and I r
 ## ✅ Merged fixes
 
 - **[NASA F Prime #6477](https://github.com/nasa/fprime/pull/6477)** — the CFDP manager didn't answer a Class 2 cancel (EOF) with a FIN.
+- **[sbi #2226](https://github.com/sbi-dev/sbi/pull/2226)** — z-scoring broke for MultipleIndependent priors whose parts are all unbounded (simulation-based inference library).
 - **[ModelScope EvalScope #2327](https://github.com/modelscope/evalscope/pull/2327)** — DROP, VQAv2 and SLAKE missed answers written as a bold `Answer:` line, so correct rows lost credit.
 - **[ModelScope EvalScope #2329](https://github.com/modelscope/evalscope/pull/2329)** — perf runs where every request failed still fed the SLA percentile and TPOT numbers, skewing the results.
 - **[Inspect #6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834)** — model grading with custom instructions counted "GRADE: Cannot determine" as correct.

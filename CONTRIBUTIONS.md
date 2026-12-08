@@ -29,7 +29,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | bunny.net Token Authentication | CDN tooling | Node.js signer sorted parameters differently from the other signers | [#25](https://github.com/BunnyWay/BunnyCDN.TokenAuthentication/pull/25) | Under review |
 | bunny.net Token Authentication | CDN tooling | README had the signing message order wrong | [#26](https://github.com/BunnyWay/BunnyCDN.TokenAuthentication/pull/26) | Under review |
 | bunny.net Terraform provider | Infrastructure | Secret attributes not marked sensitive | [#108](https://github.com/BunnyWay/terraform-provider-bunnynet/pull/108) | Merged |
-| sbi | Statistics | z-scoring bug with independent priors | [#2226](https://github.com/sbi-dev/sbi/pull/2226) | Under review |
+| sbi | Statistics | z-scoring bug with independent priors | [#2226](https://github.com/sbi-dev/sbi/pull/2226) | Merged |
 | UK AI Security Institute, Inspect | AI safety | Model grading with custom instructions scored non-grade verdicts like "GRADE: Cannot determine" as correct | [#6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834) | Merged |
 | Evidently | LLM evaluation | ContextRelevance put scores on the wrong rows when the index was unsorted or had duplicates | [#2008](https://github.com/evidentlyai/evidently/pull/2008) | Under review |
 | TruLens | LLM evaluation | Few-shot examples were dropped when the default system prompt was used | [#3121](https://github.com/truera/trulens/pull/3121) | Merged |
