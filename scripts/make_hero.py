@@ -8,10 +8,10 @@ unpacked to /tmp/heroFont. Run from the repo root.
 import base64, math, subprocess
 F='/tmp/heroFont/package/files/bricolage-grotesque-latin-%d-normal.woff2'
 NAME="Sunny Raghvendra Singh"
-L1="Blue-team security researcher."
-L2="I find security bugs in AI and MCP tools,"
-L3="and run a honeypot that has logged 9.8 million attacks."
-TAG="Dehradun, India  /  16 years in tech  /  open to remote work"
+L1="16 years in tech."
+L2="Helping build a safer web."
+L3=""
+TAG="Open to remote work"
 text=NAME+L1+L2+L3+TAG+"0123456789"
 def sub(w):
     out=f'/tmp/heroFont/f{w}.woff2'
@@ -26,7 +26,7 @@ def svg(dark):
     honey='#F0B429' if dark else '#E0A21C'
     honeyt='#F0B429' if dark else '#9A6200'
     W,H=1200,340
-    s=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{NAME}. {L1} {L2} {L3}">']
+    s=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{NAME}. {L1} {L2}">']
     s.append('<style>'+''.join(f"@font-face{{font-family:B;font-weight:{w};src:url(data:font/woff2;base64,{b}) format('woff2')}}" for w,b in fonts.items())+
              'text{font-family:B,Helvetica,Arial,sans-serif}@media (prefers-reduced-motion:reduce){animate{display:none}}</style>')
     s.append(f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="18" fill="{bg}" stroke="{line}"/>')
@@ -50,11 +50,10 @@ def svg(dark):
             else:
                 s.append(f'<polygon points="{pts}" fill="none" stroke="{line}" stroke-width="1.5"/>')
     x=56
-    s.append(f'<text x="{x}" y="112" font-size="54" font-weight="800" fill="{ink}" letter-spacing="-1">{NAME}</text>')
-    s.append(f'<text x="{x}" y="166" font-size="27" font-weight="700" fill="{honeyt}">{L1}</text>')
-    s.append(f'<text x="{x}" y="206" font-size="22" font-weight="400" fill="{ink}">{L2}</text>')
-    s.append(f'<text x="{x}" y="236" font-size="22" font-weight="400" fill="{ink}">{L3}</text>')
-    s.append(f'<text x="{x}" y="292" font-size="16" font-weight="400" fill="{sub_}">{TAG}</text>')
+    s.append(f'<text x="{x}" y="132" font-size="54" font-weight="800" fill="{ink}" letter-spacing="-1">{NAME}</text>')
+    s.append(f'<text x="{x}" y="190" font-size="30" font-weight="700" fill="{honeyt}">{L1}</text>')
+    s.append(f'<text x="{x}" y="232" font-size="26" font-weight="400" fill="{ink}">{L2}</text>')
+    s.append(f'<text x="{x}" y="284" font-size="16" font-weight="400" fill="{sub_}">{TAG}</text>')
     s.append('</svg>')
     return ''.join(s)
 open('assets/hero-dark.svg','w').write(svg(True)); open('assets/hero-light.svg','w').write(svg(False))

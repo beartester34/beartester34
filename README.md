@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Sunny Raghvendra Singh. Blue-team security researcher. I find security bugs in AI and MCP tools, and run a honeypot that has logged 9.8 million attacks." src="assets/hero-light.svg">
+  <img alt="Sunny Raghvendra Singh. 16 years in tech. Helping build a safer web. Open to remote work." src="assets/hero-light.svg">
 </picture>
 
 <p align="center">
