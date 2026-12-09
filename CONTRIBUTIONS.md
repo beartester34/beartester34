@@ -51,14 +51,14 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | trulens | — | fix(feedback): keep literal braces in custom criteria and instructions | [#3128](https://github.com/truera/trulens/pull/3128) | Under review |
 | trulens | — | fix(feedback): keep COT markers in user text out of the template swap | [#3130](https://github.com/truera/trulens/pull/3130) | Under review |
 | trulens | — | fix(feedback): pair list arguments by position under ZIP in OTEL feedback calls | [#3132](https://github.com/truera/trulens/pull/3132) | Under review |
-| trulens | — | fix(litellm): keep non-JSON replies whole in LiteLLM reasoning sanitizer | [#3134](https://github.com/truera/trulens/pull/3134) | Under review |
-| trulens | — | fix(benchmark): keep chunk scores in chunk order and confidences aligned | [#3136](https://github.com/truera/trulens/pull/3136) | Under review |
-| trulens | — | fix(cortex): drop the reasoning_effort argument Cortex does not accept | [#3138](https://github.com/truera/trulens/pull/3138) | Under review |
+| trulens | — | fix(litellm): keep non-JSON replies whole in LiteLLM reasoning sanitizer | [#3134](https://github.com/truera/trulens/pull/3134) | Merged |
+| trulens | — | fix(benchmark): keep chunk scores in chunk order and confidences aligned | [#3136](https://github.com/truera/trulens/pull/3136) | Merged |
+| trulens | — | fix(cortex): drop the reasoning_effort argument Cortex does not accept | [#3138](https://github.com/truera/trulens/pull/3138) | Merged |
 | trulens | — | fix(dashboard): compare only each metric's own columns when metric names share a prefix | [#3140](https://github.com/truera/trulens/pull/3140) | Under review |
 | falcon-mcp | — | fix(modules/discover): group caller filter inside the entity_type scope | [#607](https://github.com/CrowdStrike/falcon-mcp/pull/607) | Under review |
 | mcp-neo4j | — | cypher: reject LOAD CSV in read-only mode | [#309](https://github.com/neo4j-contrib/mcp-neo4j/pull/309) | Under review |
-| securedrop-workstation | — | Keep sd-workstation catch-all denies during the 1.10 upgrade | [#2033](https://github.com/freedomofpress/securedrop-workstation/pull/2033) | Under review |
-| trulens | — | fix(dashboard): compare filter columns directly instead of with eval() | [#3150](https://github.com/truera/trulens/pull/3150) | Under review |
+| securedrop-workstation | — | Keep sd-workstation catch-all denies during the 2.0.0 upgrade | [#2033](https://github.com/freedomofpress/securedrop-workstation/pull/2033) | Under review |
+| trulens | — | fix(dashboard): compare filter columns directly instead of with eval() | [#3150](https://github.com/truera/trulens/pull/3150) | Merged |
 | dangerzone | — | Keep the original document when archiving it and writing the safe PDF to the same path | [#1628](https://github.com/freedomofpress/dangerzone/pull/1628) | Under review |
 | promptfoo | — | fix(providers): accept function.strict in portable Gemini OpenAI tools | [#12806](https://github.com/promptfoo/promptfoo/pull/12806) | Under review |
 | promptfoo | — | fix(providers): pass custom nunjucks filters in simulated-user | [#12808](https://github.com/promptfoo/promptfoo/pull/12808) | Under review |
@@ -81,11 +81,11 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | httpd | — | mod_rewrite: Compare RewriteCond integers of any magnitude | [#1196](https://github.com/apache/httpd/pull/1196) | Under review |
 | fprime | — | CfdpManager: answer a Class 2 EOF (cancel) with a FIN | [#6477](https://github.com/nasa/fprime/pull/6477) | Merged |
 | zstd | — | Cap hashLog and ldmHashLog on 32-bit so table sizes fit in size_t | [#5136](https://github.com/meta/zstd/pull/5136) | Under review |
-| ghidra | — | YAFFS2: read each data page of a file from its own offset | [#10421](https://github.com/NationalSecurityAgency/ghidra/pull/10421) | Under review |
-| ghidra | — | CompLzss: probe for 'comp' then 'lzss', the order the header uses | [#10422](https://github.com/NationalSecurityAgency/ghidra/pull/10422) | Under review |
-| ghidra | — | CramFS: keep all 26 bits of the inode offset field | [#10423](https://github.com/NationalSecurityAgency/ghidra/pull/10423) | Under review |
-| ghidra | — | MzLoader: e_cblp of 0 means the last page is full | [#10424](https://github.com/NationalSecurityAgency/ghidra/pull/10424) | Under review |
-| ghidra | — | YAFFS2: shift file_size_high into the upper 32 bits of the file size | [#10425](https://github.com/NationalSecurityAgency/ghidra/pull/10425) | Under review |
+| ghidra | — | YAFFS2: read each data page of a file from its own offset | [#10421](https://github.com/NationalSecurityAgency/ghidra/pull/10421) | Merged |
+| ghidra | — | CompLzss: probe for 'comp' then 'lzss', the order the header uses | [#10422](https://github.com/NationalSecurityAgency/ghidra/pull/10422) | Merged |
+| ghidra | — | CramFS: keep all 26 bits of the inode offset field | [#10423](https://github.com/NationalSecurityAgency/ghidra/pull/10423) | Merged |
+| ghidra | — | MzLoader: e_cblp of 0 means the last page is full | [#10424](https://github.com/NationalSecurityAgency/ghidra/pull/10424) | Merged |
+| ghidra | — | YAFFS2: shift file_size_high into the upper 32 bits of the file size | [#10425](https://github.com/NationalSecurityAgency/ghidra/pull/10425) | Merged |
 | Apache Struts | Web framework | Rejected cookies and JSON values were logged with their value, so session and login tokens could reach application logs (WW-5906) | [#2222](https://github.com/apache/struts/pull/2222) | Merged |
 | numbat | — | fix(hook): map Kiro v3 read_file to file.read | [#122](https://github.com/perplexityai/numbat/pull/122) | Under review |
 
@@ -126,4 +126,4 @@ Credited disclosures (write-ups in [My security fixes](https://github.com/bearte
 
 - **Upstash Context7** (ctx7 CLI): reported privately that `setup`/`remove --project` could write or delete files outside the project. Fixed in ctx7 0.13.2 and credited in the [release notes](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
 
-Last updated: 8 December 2026.
+Last updated: 9 December 2026.

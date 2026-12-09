@@ -47,6 +47,7 @@ Reported privately, fixed by the maintainers, credited to me. Full write-ups in 
 ## Merged open-source fixes
 
 - **[NASA F Prime #6477](https://github.com/nasa/fprime/pull/6477)**: the CFDP manager didn't answer a Class 2 cancel (EOF) with a FIN.
+- **[NSA Ghidra](https://github.com/NationalSecurityAgency/ghidra/pull/10421)**: five file-format parsing fixes (YAFFS2, CramFS, CompLzss, MZ loader) merged into the NSA's reverse-engineering framework.
 - **[Inspect #6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834)** (UK AISI): model grading with custom instructions counted "GRADE: Cannot determine" as correct.
 - **[TruLens](https://github.com/truera/trulens/pull/3089)**: four scoring fixes in the 2.17.0 release, where I'm listed as a new contributor.
 - **[DeepEval #3825](https://github.com/confident-ai/deepeval/pull/3825)**: multi-turn metrics couldn't find the user's task when the assistant spoke first.
@@ -56,6 +57,11 @@ Reported privately, fixed by the maintainers, credited to me. Full write-ups in 
 
 - 🔐 **[Upstash Context7 — ctx7 0.13.2](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2)**: `--project` setup/remove could write or delete files outside the project.
 - **[NASA F Prime #6477](https://github.com/nasa/fprime/pull/6477)**: the CFDP manager didn't answer a Class 2 cancel (EOF) with a FIN.
+- **[NSA Ghidra #10421](https://github.com/NationalSecurityAgency/ghidra/pull/10421)**: YAFFS2 extraction read every data page of a file from the wrong offset.
+- **[NSA Ghidra #10425](https://github.com/NationalSecurityAgency/ghidra/pull/10425)**: YAFFS2 dropped the high 32 bits of large file sizes.
+- **[NSA Ghidra #10423](https://github.com/NationalSecurityAgency/ghidra/pull/10423)**: CramFS cut the 26-bit inode offset field short.
+- **[NSA Ghidra #10422](https://github.com/NationalSecurityAgency/ghidra/pull/10422)**: CompLzss probed for its header magic in the wrong order.
+- **[NSA Ghidra #10424](https://github.com/NationalSecurityAgency/ghidra/pull/10424)**: the MZ loader treated e_cblp of 0 as an empty last page instead of a full one.
 - 🔐 **[Apache Struts #2222](https://github.com/apache/struts/pull/2222)**: rejected cookies were logged with their value ([WW-5906](https://issues.apache.org/jira/browse/WW-5906)).
 - 🔐 **[bunny.net Terraform provider v0.21.0](https://github.com/BunnyWay/terraform-provider-bunnynet/blob/main/CHANGELOG.md#0210---2026-12-01)**: the provider wrote credentials to its logs.
 - **[bunny.net Terraform provider #108](https://github.com/BunnyWay/terraform-provider-bunnynet/pull/108)**: secret attributes weren't marked sensitive.
@@ -69,6 +75,10 @@ Reported privately, fixed by the maintainers, credited to me. Full write-ups in 
 - **[TruLens #3111](https://github.com/truera/trulens/pull/3111)**: the agreement check asked for its reference answer without the question.
 - **[TruLens #3121](https://github.com/truera/trulens/pull/3121)**: few-shot examples were dropped when the default system prompt was used.
 - **[TruLens #3114](https://github.com/truera/trulens/pull/3114)**: groundedness dropped an answer that was just a number.
+- **[TruLens #3150](https://github.com/truera/trulens/pull/3150)**: the dashboard's compare page ran filter values through `eval()`.
+- **[TruLens #3134](https://github.com/truera/trulens/pull/3134)**: the LiteLLM reasoning sanitizer broke non-JSON judge replies.
+- **[TruLens #3136](https://github.com/truera/trulens/pull/3136)**: benchmark chunk scores came back out of order, misaligned with their confidences.
+- **[TruLens #3138](https://github.com/truera/trulens/pull/3138)**: Cortex feedback calls crashed on a `reasoning_effort` argument Cortex doesn't accept.
 - **[DeepEval #3825](https://github.com/confident-ai/deepeval/pull/3825)**: multi-turn metrics couldn't find the user's task when the assistant spoke first.
 
 </details>
