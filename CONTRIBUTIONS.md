@@ -107,6 +107,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 After I reported these, maintainers or other contributors opened their own fixes too. Three have been merged; the rest are still under review alongside mine.
 
 - **Snowflake Snowpark** [#4562](https://github.com/snowflakedb/snowpark-python/issues/4562): MOD/`%` in local testing now matches Snowflake's truncated remainder for negative numbers. Fixed in [#4612](https://github.com/snowflakedb/snowpark-python/pull/4612) by a Snowflake engineer (merged 8 Dec 2026).
+- **Snowflake Snowpark** [#4561](https://github.com/snowflakedb/snowpark-python/issues/4561): DATEDIFF in local testing counted elapsed time instead of date/time boundaries (e.g. 59 instead of 60 minutes). Fix in [#4616](https://github.com/snowflakedb/snowpark-python/pull/4616) by another contributor, using the boundary-based calculation I proposed (credited in the PR).
 - **Giskard** [#3005](https://github.com/Giskard-AI/giskard-oss/issues/3005): fixed in [#3006](https://github.com/Giskard-AI/giskard-oss/pull/3006) by another contributor (merged).
 - **Giskard** [#3002](https://github.com/Giskard-AI/giskard-oss/issues/3002): another fix in [#3003](https://github.com/Giskard-AI/giskard-oss/pull/3003); mine is [#3013](https://github.com/Giskard-AI/giskard-oss/pull/3013).
 - **Ragas** [#3184](https://github.com/vibrantlabsai/ragas/issues/3184): another fix in [#3187](https://github.com/vibrantlabsai/ragas/pull/3187); mine is [#3185](https://github.com/vibrantlabsai/ragas/pull/3185).
