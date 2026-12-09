@@ -99,9 +99,11 @@ Reported privately, fixed by the maintainers, credited to me. Full write-ups in 
 
 **Open to remote roles and contracts** in security research, AI evaluation, verifying AI-written code, full-stack web development and technical SEO. Also open to research collaborations on LLM evaluation and threat analysis. [Get in touch →](https://sunny.firstlightdog.com/contact/) · [CV (JSON)](resume.json)
 
-<table>
-<tr>
-<td width="160"><img src="cooper.png" alt="Sunny with his Labrador, Cooper" width="150"></td>
-<td><b>🐾 How Cooper led me into AI research.</b> When my Labrador, Cooper, was diagnosed with diabetes, I built <a href="https://firstlightdog.com/">First Light Dog</a> for other owners in India. Reading their discussions led to my <a href="https://doi.org/10.5281/zenodo.24439010">first preprint</a>, where I tested whether a language model could tell which owner reported doing what.</td>
-</tr>
-</table>
+### 🐾 How Cooper led me into AI research
+
+When my Labrador, Cooper, was diagnosed with diabetes, I built [First Light Dog](https://firstlightdog.com/) for other owners in India. Reading their discussions led to my [first preprint](https://doi.org/10.5281/zenodo.24439010), where I tested whether a language model could tell which owner reported doing what.
+
+<p align="center">
+  <img src="cooper.png" alt="Sunny with his Labrador, Cooper" width="240"><br>
+  <sub>With Cooper, the reason I started First Light Dog.</sub>
+</p>
