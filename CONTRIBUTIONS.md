@@ -60,7 +60,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | securedrop-workstation | — | Keep sd-workstation catch-all denies during the 2.0.0 upgrade | [#2033](https://github.com/freedomofpress/securedrop-workstation/pull/2033) | Merged |
 | trulens | — | fix(dashboard): compare filter columns directly instead of with eval() | [#3150](https://github.com/truera/trulens/pull/3150) | Merged |
 | dangerzone | — | Keep the original document when archiving it and writing the safe PDF to the same path | [#1628](https://github.com/freedomofpress/dangerzone/pull/1628) | Under review |
-| promptfoo | — | fix(providers): accept function.strict in portable Gemini OpenAI tools | [#12806](https://github.com/promptfoo/promptfoo/pull/12806) | Under review |
+| promptfoo | LLM evaluation | Portable Gemini OpenAI tool definitions were rejected when they set function.strict | [#12806](https://github.com/promptfoo/promptfoo/pull/12806) | Merged |
 | promptfoo | — | fix(providers): pass custom nunjucks filters in simulated-user | [#12808](https://github.com/promptfoo/promptfoo/pull/12808) | Under review |
 | promptfoo | — | fix(security): redact ElevenLabs xi_api_key in debug logs | [#12809](https://github.com/promptfoo/promptfoo/pull/12809) | Under review |
 | evalscope | — | fix(benchmarks): read bold ANSWER lines in DROP, VQAv2 and SLAKE | [#2327](https://github.com/modelscope/evalscope/pull/2327) | Merged |

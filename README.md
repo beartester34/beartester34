@@ -66,6 +66,7 @@ Reported privately, fixed by the maintainers, credited to me. Full write-ups in 
 - 🔐 **[bunny.net Terraform provider v0.21.0](https://github.com/BunnyWay/terraform-provider-bunnynet/blob/main/CHANGELOG.md#0210---2026-12-01)**: the provider wrote credentials to its logs.
 - **[bunny.net Terraform provider #108](https://github.com/BunnyWay/terraform-provider-bunnynet/pull/108)**: secret attributes weren't marked sensitive.
 - **[sbi #2226](https://github.com/sbi-dev/sbi/pull/2226)**: z-scoring broke for MultipleIndependent priors whose parts are all unbounded.
+- **[promptfoo #12806](https://github.com/promptfoo/promptfoo/pull/12806)**: portable Gemini OpenAI tool definitions were rejected when they set `function.strict`.
 - **[ModelScope EvalScope #2327](https://github.com/modelscope/evalscope/pull/2327)**: DROP, VQAv2 and SLAKE missed answers written as a bold `Answer:` line.
 - **[ModelScope EvalScope #2329](https://github.com/modelscope/evalscope/pull/2329)**: perf runs where every request failed still fed the SLA percentile and TPOT numbers.
 - **[Inspect #6834](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6834)**: model grading with custom instructions counted "GRADE: Cannot determine" as correct.
