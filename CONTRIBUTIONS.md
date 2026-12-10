@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**80 pull requests and 72 bug reports across 54 projects.**
+**82 pull requests and 75 bug reports across 57 projects.**
 
 ## Pull requests
 
@@ -57,7 +57,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | trulens | — | fix(dashboard): compare only each metric's own columns when metric names share a prefix | [#3140](https://github.com/truera/trulens/pull/3140) | Under review |
 | falcon-mcp | — | fix(modules/discover): group caller filter inside the entity_type scope | [#607](https://github.com/CrowdStrike/falcon-mcp/pull/607) | Under review |
 | mcp-neo4j | — | cypher: reject LOAD CSV in read-only mode | [#309](https://github.com/neo4j-contrib/mcp-neo4j/pull/309) | Under review |
-| securedrop-workstation | — | Keep sd-workstation catch-all denies during the 2.0.0 upgrade | [#2033](https://github.com/freedomofpress/securedrop-workstation/pull/2033) | Under review |
+| securedrop-workstation | — | Keep sd-workstation catch-all denies during the 2.0.0 upgrade | [#2033](https://github.com/freedomofpress/securedrop-workstation/pull/2033) | Merged |
 | trulens | — | fix(dashboard): compare filter columns directly instead of with eval() | [#3150](https://github.com/truera/trulens/pull/3150) | Merged |
 | dangerzone | — | Keep the original document when archiving it and writing the safe PDF to the same path | [#1628](https://github.com/freedomofpress/dangerzone/pull/1628) | Under review |
 | promptfoo | — | fix(providers): accept function.strict in portable Gemini OpenAI tools | [#12806](https://github.com/promptfoo/promptfoo/pull/12806) | Under review |
@@ -88,6 +88,8 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | ghidra | — | YAFFS2: shift file_size_high into the upper 32 bits of the file size | [#10425](https://github.com/NationalSecurityAgency/ghidra/pull/10425) | Merged |
 | Apache Struts | Web framework | Rejected cookies and JSON values were logged with their value, so session and login tokens could reach application logs (WW-5906) | [#2222](https://github.com/apache/struts/pull/2222) | Merged |
 | numbat | — | fix(hook): map Kiro v3 read_file to file.read | [#122](https://github.com/perplexityai/numbat/pull/122) | Under review |
+| inspect_swe | — | fix: MCP server credentials readable by the agent in claude_code, gemini_cli, kimi_code and opencode | [#318](https://github.com/meridianlabs-ai/inspect_swe/pull/318) | Under review |
+| router | — | fix(proxy): refuse Codex image requests when openai is excluded | [#2933](https://github.com/weave-os/router/pull/2933) | Under review |
 
 ## Bugs reported (selected)
 
@@ -126,4 +128,4 @@ Credited disclosures (write-ups in [My security fixes](https://github.com/bearte
 
 - **Upstash Context7** (ctx7 CLI): reported privately that `setup`/`remove --project` could write or delete files outside the project. Fixed in ctx7 0.13.2 and credited in the [release notes](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
 
-Last updated: 9 December 2026.
+Last updated: 10 December 2026.
