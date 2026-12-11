@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**82 pull requests and 75 bug reports across 57 projects.**
+**85 pull requests and 77 bug reports across 59 projects.**
 
 ## Pull requests
 
@@ -62,7 +62,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | dangerzone | — | Keep the original document when archiving it and writing the safe PDF to the same path | [#1628](https://github.com/freedomofpress/dangerzone/pull/1628) | Under review |
 | promptfoo | LLM evaluation | Portable Gemini OpenAI tool definitions were rejected when they set function.strict | [#12806](https://github.com/promptfoo/promptfoo/pull/12806) | Merged |
 | promptfoo | — | fix(providers): pass custom nunjucks filters in simulated-user | [#12808](https://github.com/promptfoo/promptfoo/pull/12808) | Under review |
-| promptfoo | — | fix(security): redact ElevenLabs xi_api_key in debug logs | [#12809](https://github.com/promptfoo/promptfoo/pull/12809) | Under review |
+| promptfoo | — | fix(security): redact ElevenLabs xi_api_key in debug logs | [#12809](https://github.com/promptfoo/promptfoo/pull/12809) | Merged |
 | evalscope | — | fix(benchmarks): read bold ANSWER lines in DROP, VQAv2 and SLAKE | [#2327](https://github.com/modelscope/evalscope/pull/2327) | Merged |
 | evalscope | — | fix(perf): exclude fully failed runs from SLA percentile and TPOT metrics | [#2329](https://github.com/modelscope/evalscope/pull/2329) | Merged |
 | evalscope | — | fix(air-bench): read only a standalone choice letter after "answer" | [#2331](https://github.com/modelscope/evalscope/pull/2331) | Closed |
@@ -73,7 +73,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | arcade-mcp | — | fix(arcade-tdk): read a Unix-time `x-ratelimit-reset` as the time left until the reset | [#1072](https://github.com/ArcadeAI/arcade-mcp/pull/1072) | Under review |
 | .github | — | SECURITY.md lists a mailbox that no longer accepts reports | [#121](https://github.com/cloudflare/.github/pull/121) | Under review |
 | OSWorld | — | fix(agents): parse accessibility-tree geometry without eval() | [#737](https://github.com/xlang-ai/OSWorld/pull/737) | Under review |
-| OSWorld | — | fix(metrics): reject unsafe tar members in compare_archive | [#738](https://github.com/xlang-ai/OSWorld/pull/738) | Under review |
+| OSWorld | — | fix(metrics): reject unsafe tar members in compare_archive | [#738](https://github.com/xlang-ai/OSWorld/pull/738) | Merged |
 | weave | — | fix(weave): keep model output and other scores when one scorer raises | [#8128](https://github.com/wandb/weave/pull/8128) | Under review |
 | adk-python | — | fix(artifacts): keep GcsArtifactService scopes separate when ids contain '/' | [#8538](https://github.com/google/adk-python/pull/8538) | Under review |
 | awesome-mcp-security | — | Add MCP honeypot write-up (A year of running a honeypot, five weeks of MCP) | [#525](https://github.com/Puliczek/awesome-mcp-security/pull/525) | Merged |
@@ -90,6 +90,9 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | numbat | — | fix(hook): map Kiro v3 read_file to file.read | [#122](https://github.com/perplexityai/numbat/pull/122) | Under review |
 | inspect_swe | — | fix: MCP server credentials readable by the agent in claude_code, gemini_cli, kimi_code and opencode | [#318](https://github.com/meridianlabs-ai/inspect_swe/pull/318) | Under review |
 | router | — | fix(proxy): refuse Codex image requests when openai is excluded | [#2933](https://github.com/weave-os/router/pull/2933) | Under review |
+| github-mcp-server | — | fix: limit resource completions to enabled resource templates | [#4071](https://github.com/github/github-mcp-server/pull/4071) | Under review |
+| inspect_ai | — | fix: keep MCP server credentials passed to a task, solver or scorer out of eval logs | [#7302](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7302) | Under review |
+| legacy2mcp | — | Fix Oracle table tools failing at startup with ORA-01745 | [#227](https://github.com/OWASP/legacy2mcp/pull/227) | Under review |
 
 ## Bugs reported (selected)
 
@@ -128,4 +131,4 @@ Credited disclosures (write-ups in [My security fixes](https://github.com/bearte
 
 - **Upstash Context7** (ctx7 CLI): reported privately that `setup`/`remove --project` could write or delete files outside the project. Fixed in ctx7 0.13.2 and credited in the [release notes](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
 
-Last updated: 10 December 2026.
+Last updated: 11 December 2026.
