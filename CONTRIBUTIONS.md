@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**85 pull requests and 77 bug reports across 59 projects.**
+**85 pull requests and 79 bug reports across 61 projects.**
 
 ## Pull requests
 
@@ -72,7 +72,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | arcade-mcp | — | fix(arcade-core): pass a tool argument named `context` to the tool instead of failing the call | [#1070](https://github.com/ArcadeAI/arcade-mcp/pull/1070) | Under review |
 | arcade-mcp | — | fix(arcade-tdk): read a Unix-time `x-ratelimit-reset` as the time left until the reset | [#1072](https://github.com/ArcadeAI/arcade-mcp/pull/1072) | Under review |
 | .github | — | SECURITY.md lists a mailbox that no longer accepts reports | [#121](https://github.com/cloudflare/.github/pull/121) | Under review |
-| OSWorld | — | fix(agents): parse accessibility-tree geometry without eval() | [#737](https://github.com/xlang-ai/OSWorld/pull/737) | Under review |
+| OSWorld | — | fix(agents): parse accessibility-tree geometry without eval() | [#737](https://github.com/xlang-ai/OSWorld/pull/737) | Merged |
 | OSWorld | — | fix(metrics): reject unsafe tar members in compare_archive | [#738](https://github.com/xlang-ai/OSWorld/pull/738) | Merged |
 | weave | — | fix(weave): keep model output and other scores when one scorer raises | [#8128](https://github.com/wandb/weave/pull/8128) | Under review |
 | adk-python | — | fix(artifacts): keep GcsArtifactService scopes separate when ids contain '/' | [#8538](https://github.com/google/adk-python/pull/8538) | Under review |
@@ -131,4 +131,4 @@ Credited disclosures (write-ups in [My security fixes](https://github.com/bearte
 
 - **Upstash Context7** (ctx7 CLI): reported privately that `setup`/`remove --project` could write or delete files outside the project. Fixed in ctx7 0.13.2 and credited in the [release notes](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
 
-Last updated: 11 December 2026.
+Last updated: 12 December 2026.
