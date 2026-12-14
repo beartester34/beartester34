@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/beartester34/security-fixes"><img src="https://img.shields.io/badge/security%20fixes-4%20credited-9A6200" alt="4 credited security fixes"></a>
+  <a href="https://github.com/beartester34/security-fixes"><img src="https://img.shields.io/badge/security%20fixes-5%20credited-9A6200" alt="5 credited security fixes"></a>
   <a href="CONTRIBUTIONS.md"><img src="https://img.shields.io/badge/open%20source-80%20PRs%20%C2%B7%2072%20bug%20reports%20%C2%B7%2054%20projects-0F2536" alt="80 PRs and 72 bug reports across 54 projects"></a>
   <a href="https://doi.org/10.5281/zenodo.24705488"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24705488.svg" alt="Honeynet DOI"></a>
 </p>
@@ -22,6 +22,7 @@ Reported privately, fixed by the maintainers, credited to me. Full write-ups in 
 
 | Project | What the bug did | Advisory | CVE | Write-up |
 |---|---|---|---|---|
+| **TruLens** (LLM evaluation) | Groundedness ran the LLM judge's reply through `eval()`, so an untrusted judge endpoint could run code on the evaluating machine | [TruLens 2.17.2](https://github.com/truera/trulens/releases/tag/trulens-2.17.2) · [#3197](https://github.com/truera/trulens/pull/3197) | — | [Read](https://github.com/beartester34/security-fixes/blob/main/2026/trulens-groundedness-judge-reply-eval.md) |
 | **Obot** (MCP gateway) | Users of a shared vMCP could call tools an admin hadn't granted them | [GHSA-j4vr-8r3p-jmp9](https://github.com/obot-platform/obot/security/advisories/GHSA-j4vr-8r3p-jmp9) · High 8.1 | Awaited | [Read](https://github.com/beartester34/security-fixes/blob/main/2026/obot-vmcp-tool-grant-bypass.md) |
 | **Upstash Context7** (`ctx7`) | `--project` setup/remove could write or delete files outside the project | [ctx7 0.13.2](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2) | — | [Read](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md) |
 | **Apache Struts** | Rejected cookies were logged with their value, leaking session tokens to logs | [WW-5906](https://issues.apache.org/jira/browse/WW-5906) · [#2222](https://github.com/apache/struts/pull/2222) | — | [Read](https://github.com/beartester34/security-fixes/blob/main/2026/struts-cookieinterceptor-logged-cookie-values.md) |
@@ -55,6 +56,7 @@ Reported privately, fixed by the maintainers, credited to me. Full write-ups in 
 <details>
 <summary><b>All merged fixes</b></summary>
 
+- 🔐 **[TruLens 2.17.2](https://github.com/truera/trulens/releases/tag/trulens-2.17.2)**: groundedness ran the LLM judge's reply through `eval()`; now parsed as data only (credited as reporter).
 - 🔐 **[Upstash Context7 — ctx7 0.13.2](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2)**: `--project` setup/remove could write or delete files outside the project.
 - **[NASA F Prime #6477](https://github.com/nasa/fprime/pull/6477)**: the CFDP manager didn't answer a Class 2 cancel (EOF) with a FIN.
 - **[NSA Ghidra #10421](https://github.com/NationalSecurityAgency/ghidra/pull/10421)**: YAFFS2 extraction read every data page of a file from the wrong offset.
