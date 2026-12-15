@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**90 pull requests and 79 bug reports across 62 projects.**
+**91 pull requests and 79 bug reports across 63 projects.**
 
 ## Pull requests
 
@@ -98,6 +98,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | mcp | — | fix(dynamodb-mcp-server): reject key delimiter in generated key field values | [#5303](https://github.com/awslabs/mcp/pull/5303) | Under review |
 | mcp | — | fix(aws-api-mcp-server): refuse calls when the security policy file fails to load | [#5307](https://github.com/awslabs/mcp/pull/5307) | Under review |
 | mcp | — | fix(billing-cost-management-mcp-server): store session database in a private per-user directory | [#5312](https://github.com/awslabs/mcp/pull/5312) | Under review |
+| .github | — | SECURITY.md: say that email reports are forwarded to HackerOne | [#20](https://github.com/vercel/.github/pull/20) | Under review |
 
 ## Bugs reported (selected)
 
