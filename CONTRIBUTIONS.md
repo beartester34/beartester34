@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**91 pull requests and 79 bug reports across 63 projects.**
+**93 pull requests and 80 bug reports across 64 projects.**
 
 ## Pull requests
 
@@ -92,13 +92,15 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | router | — | fix(proxy): refuse Codex image requests when openai is excluded | [#2933](https://github.com/weave-os/router/pull/2933) | Under review |
 | github-mcp-server | — | fix: limit resource completions to enabled resource templates | [#4071](https://github.com/github/github-mcp-server/pull/4071) | Under review |
 | inspect_ai | — | fix: keep MCP server credentials passed to a task, solver or scorer out of eval logs | [#7302](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7302) | Under review |
-| legacy2mcp | — | Fix Oracle table tools failing at startup with ORA-01745 | [#227](https://github.com/OWASP/legacy2mcp/pull/227) | Under review |
+| legacy2mcp | — | Fix Oracle table tools failing at startup with ORA-01745 | [#227](https://github.com/OWASP/legacy2mcp/pull/227) | Merged |
 | mcp | — | fix(mssql-mcp-server): wrap driver error text in the untrusted-data boundary | [#5301](https://github.com/awslabs/mcp/pull/5301) | Under review |
 | mcp | — | fix(oracle-mcp-server): wrap driver error text in the untrusted-data boundary | [#5302](https://github.com/awslabs/mcp/pull/5302) | Under review |
 | mcp | — | fix(dynamodb-mcp-server): reject key delimiter in generated key field values | [#5303](https://github.com/awslabs/mcp/pull/5303) | Under review |
 | mcp | — | fix(aws-api-mcp-server): refuse calls when the security policy file fails to load | [#5307](https://github.com/awslabs/mcp/pull/5307) | Under review |
 | mcp | — | fix(billing-cost-management-mcp-server): store session database in a private per-user directory | [#5312](https://github.com/awslabs/mcp/pull/5312) | Under review |
 | .github | — | SECURITY.md: say that email reports are forwarded to HackerOne | [#20](https://github.com/vercel/.github/pull/20) | Under review |
+| orca | — | fix(mcp-servers): answer a shared MCP session only to the relay owner that opened it | [#69788](https://github.com/stablyai/orca/pull/69788) | Closed |
+| securedrop-workstation | — | Move qubes.USB denies to 60- so they sort after usb-proxy's 50- allows | [#2077](https://github.com/freedomofpress/securedrop-workstation/pull/2077) | Under review |
 
 ## Bugs reported (selected)
 
@@ -138,4 +140,4 @@ Credited disclosures (write-ups in [My security fixes](https://github.com/bearte
 - **TruLens** (LLM evaluation): reported privately that the groundedness trivial-statement filter ran the LLM judge's reply through `eval()`, so a reply from an untrusted judge endpoint could run code on the evaluating machine. Fixed in TruLens 2.17.2 ([#3197](https://github.com/truera/trulens/pull/3197)) and credited in the [release notes](https://github.com/truera/trulens/releases/tag/trulens-2.17.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/trulens-groundedness-judge-reply-eval.md).
 - **Upstash Context7** (ctx7 CLI): reported privately that `setup`/`remove --project` could write or delete files outside the project. Fixed in ctx7 0.13.2 and credited in the [release notes](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
 
-Last updated: 15 December 2026.
+Last updated: 16 December 2026.
