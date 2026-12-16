@@ -98,7 +98,6 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | mcp | — | fix(dynamodb-mcp-server): reject key delimiter in generated key field values | [#5303](https://github.com/awslabs/mcp/pull/5303) | Under review |
 | mcp | — | fix(aws-api-mcp-server): refuse calls when the security policy file fails to load | [#5307](https://github.com/awslabs/mcp/pull/5307) | Under review |
 | mcp | — | fix(billing-cost-management-mcp-server): store session database in a private per-user directory | [#5312](https://github.com/awslabs/mcp/pull/5312) | Under review |
-| .github | — | SECURITY.md: say that email reports are forwarded to HackerOne | [#20](https://github.com/vercel/.github/pull/20) | Under review |
 | orca | — | fix(mcp-servers): answer a shared MCP session only to the relay owner that opened it | [#69788](https://github.com/stablyai/orca/pull/69788) | Closed |
 | securedrop-workstation | — | Move qubes.USB denies to 60- so they sort after usb-proxy's 50- allows | [#2077](https://github.com/freedomofpress/securedrop-workstation/pull/2077) | Under review |
 
