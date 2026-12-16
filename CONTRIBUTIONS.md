@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**93 pull requests and 80 bug reports across 64 projects.**
+**94 pull requests and 82 bug reports across 67 projects.**
 
 ## Pull requests
 
@@ -80,7 +80,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | PrestaShop | — | Enforce virtual product download limits atomically | [#43781](https://github.com/PrestaShop/PrestaShop/pull/43781) | Under review |
 | httpd | — | mod_rewrite: Compare RewriteCond integers of any magnitude | [#1196](https://github.com/apache/httpd/pull/1196) | Under review |
 | fprime | — | CfdpManager: answer a Class 2 EOF (cancel) with a FIN | [#6477](https://github.com/nasa/fprime/pull/6477) | Merged |
-| zstd | — | Cap hashLog and ldmHashLog on 32-bit so table sizes fit in size_t | [#5136](https://github.com/meta/zstd/pull/5136) | Under review |
+| zstd | — | Cap hashLog and ldmHashLog on 32-bit so table sizes fit in size_t | [#5136](https://github.com/meta/zstd/pull/5136) | Merged |
 | ghidra | — | YAFFS2: read each data page of a file from its own offset | [#10421](https://github.com/NationalSecurityAgency/ghidra/pull/10421) | Merged |
 | ghidra | — | CompLzss: probe for 'comp' then 'lzss', the order the header uses | [#10422](https://github.com/NationalSecurityAgency/ghidra/pull/10422) | Merged |
 | ghidra | — | CramFS: keep all 26 bits of the inode offset field | [#10423](https://github.com/NationalSecurityAgency/ghidra/pull/10423) | Merged |
@@ -88,8 +88,8 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | ghidra | — | YAFFS2: shift file_size_high into the upper 32 bits of the file size | [#10425](https://github.com/NationalSecurityAgency/ghidra/pull/10425) | Merged |
 | Apache Struts | Web framework | Rejected cookies and JSON values were logged with their value, so session and login tokens could reach application logs (WW-5906) | [#2222](https://github.com/apache/struts/pull/2222) | Merged |
 | numbat | — | fix(hook): map Kiro v3 read_file to file.read | [#122](https://github.com/perplexityai/numbat/pull/122) | Under review |
-| inspect_swe | — | fix: MCP server credentials readable by the agent in claude_code, gemini_cli, kimi_code and opencode | [#318](https://github.com/meridianlabs-ai/inspect_swe/pull/318) | Under review |
-| router | — | fix(proxy): refuse Codex image requests when openai is excluded | [#2933](https://github.com/weave-os/router/pull/2933) | Under review |
+| inspect_swe | — | fix: MCP server credentials readable by the agent in several coding-agent backends | [#318](https://github.com/meridianlabs-ai/inspect_swe/pull/318) | Under review |
+| router | — | fix(proxy): refuse image requests from the coding client when openai is excluded | [#2933](https://github.com/weave-os/router/pull/2933) | Under review |
 | github-mcp-server | — | fix: limit resource completions to enabled resource templates | [#4071](https://github.com/github/github-mcp-server/pull/4071) | Under review |
 | inspect_ai | — | fix: keep MCP server credentials passed to a task, solver or scorer out of eval logs | [#7302](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7302) | Under review |
 | legacy2mcp | — | Fix Oracle table tools failing at startup with ORA-01745 | [#227](https://github.com/OWASP/legacy2mcp/pull/227) | Merged |
