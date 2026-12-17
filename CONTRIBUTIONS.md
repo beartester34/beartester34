@@ -87,7 +87,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | ghidra | — | MzLoader: e_cblp of 0 means the last page is full | [#10424](https://github.com/NationalSecurityAgency/ghidra/pull/10424) | Merged |
 | ghidra | — | YAFFS2: shift file_size_high into the upper 32 bits of the file size | [#10425](https://github.com/NationalSecurityAgency/ghidra/pull/10425) | Merged |
 | Apache Struts | Web framework | Rejected cookies and JSON values were logged with their value, so session and login tokens could reach application logs (WW-5906) | [#2222](https://github.com/apache/struts/pull/2222) | Merged |
-| numbat | — | fix(hook): map Kiro v3 read_file to file.read | [#122](https://github.com/perplexityai/numbat/pull/122) | Under review |
+| numbat | — | fix(hook): map Kiro v3 read_file to file.read | [#122](https://github.com/perplexityai/numbat/pull/122) | Merged |
 | inspect_swe | — | fix: MCP server credentials readable by the agent in several coding-agent backends | [#318](https://github.com/meridianlabs-ai/inspect_swe/pull/318) | Under review |
 | router | — | fix(proxy): refuse image requests from the coding client when openai is excluded | [#2933](https://github.com/weave-os/router/pull/2933) | Under review |
 | github-mcp-server | — | fix: limit resource completions to enabled resource templates | [#4071](https://github.com/github/github-mcp-server/pull/4071) | Under review |
