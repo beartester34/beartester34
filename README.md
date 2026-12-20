@@ -39,6 +39,8 @@ Reported privately, fixed by the maintainers, credited to me. Full write-ups in 
 
 📌 Listed in [awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security) for my write-up [A year of running a honeypot, five weeks of MCP](https://github.com/beartester34/bearbuilds-honeynet/blob/main/docs/articles/mcp-traffic.md).
 
+📌 The dataset is listed in [awesome-honeypots](https://github.com/paralax/awesome-honeypots#data-tools) under Data Tools → Datasets.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beartester34/bearbuilds-honeynet/main/assets/hero-ai-traps-dark.svg">
   <img alt="Daily requests to four emulated AI and developer services from 31 Oct to 28 Nov 2026: Ollama 24,333, Kubernetes API 12,161, Docker Engine API 5,268, MCP server 369." src="https://raw.githubusercontent.com/beartester34/bearbuilds-honeynet/main/assets/hero-ai-traps-light.svg">
