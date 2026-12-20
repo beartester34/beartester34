@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**96 pull requests and 91 bug reports across 75 projects.**
+**97 pull requests and 101 bug reports across 84 projects.**
 
 ## Pull requests
 
@@ -41,7 +41,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | Hugging Face lighteval | LLM evaluation | Swiss legal and MixEval judges misread integer and multi-digit verdicts | [#1547](https://github.com/huggingface/lighteval/pull/1547) | Under review |
 | Ragas | LLM evaluation | DataCompyScore failed with datacompy 1.0 and later | [#3185](https://github.com/vibrantlabsai/ragas/pull/3185) | Under review |
 | Snowflake Snowpark | Data tooling | Local testing overflowed integers for ShortType and ByteType | [#4570](https://github.com/snowflakedb/snowpark-python/pull/4570) | Under review |
-| awesome-honeypots | — | Add Bear Builds Honeynet dataset under Data Tools | [#187](https://github.com/paralax/awesome-honeypots/pull/187) | Under review |
+| awesome-honeypots | — | Add Bear Builds Honeynet dataset under Data Tools | [#187](https://github.com/paralax/awesome-honeypots/pull/187) | Merged |
 | awesome-threat-intelligence | — | Add Bear Builds Honeynet to Sources | [#530](https://github.com/hslatman/awesome-threat-intelligence/pull/530) | Under review |
 | apd-core | — | Add Bear Builds Honeynet under CyberSecurity | [#1295](https://github.com/awesomedata/apd-core/pull/1295) | Under review |
 | awesome-mcp-security | — | Add Bear Builds Honeynet (MCP honeypot data) to Other Useful Resources | [#493](https://github.com/Puliczek/awesome-mcp-security/pull/493) | Closed |
