@@ -91,7 +91,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | inspect_swe | — | fix: MCP server credentials readable by the agent in several coding-agent backends | [#318](https://github.com/meridianlabs-ai/inspect_swe/pull/318) | Under review |
 | router | — | fix(proxy): refuse image requests from the coding client when openai is excluded | [#2933](https://github.com/weave-os/router/pull/2933) | Under review |
 | github-mcp-server | — | fix: limit resource completions to enabled resource templates | [#4071](https://github.com/github/github-mcp-server/pull/4071) | Under review |
-| inspect_ai | — | fix: keep MCP server credentials passed to a task, solver or scorer out of eval logs | [#7302](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7302) | Under review |
+| UK AI Security Institute, Inspect | AI safety | MCP server credentials passed to a task, solver or scorer were saved in eval logs | [#7302](https://github.com/UKGovernmentBEIS/inspect_ai/pull/7302) | Merged |
 | legacy2mcp | — | Fix Oracle table tools failing at startup with ORA-01745 | [#227](https://github.com/OWASP/legacy2mcp/pull/227) | Merged |
 | mcp | — | fix(mssql-mcp-server): wrap driver error text in the untrusted-data boundary | [#5301](https://github.com/awslabs/mcp/pull/5301) | Under review |
 | mcp | — | fix(oracle-mcp-server): wrap driver error text in the untrusted-data boundary | [#5302](https://github.com/awslabs/mcp/pull/5302) | Under review |
