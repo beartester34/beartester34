@@ -23,7 +23,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | Opik | LLM evaluation | G-Eval reason parsing failed on wrapped JSON | [#9777](https://github.com/comet-ml/opik/pull/9777) | Merged |
 | LangChain openevals | LLM evaluation | JSON-match rubric schema missing required fields | [#330](https://github.com/langchain-ai/openevals/pull/330) | Under review |
 | Braintrust autoevals | LLM evaluation | ExactMatch docs gave the wrong key-order result | [#285](https://github.com/braintrustdata/autoevals/pull/285) | Under review |
-| W&B Weave | ML tooling | Summarisation scorer crashed on empty output | [#8115](https://github.com/wandb/weave/pull/8115) | Under review |
+| W&B Weave | ML tooling | Summarisation scorer crashed on empty output | [#8115](https://github.com/wandb/weave/pull/8115) | Closed |
 | Haystack | LLM evaluation | Faithfulness evaluator didn't validate statement scores | [#13978](https://github.com/deepset-ai/haystack/pull/13978) | Closed |
 | LiteLLM | AI gateway | Azure server errors skipped the configured retries | [#54864](https://github.com/BerriAI/litellm/pull/54864) | Under review |
 | bunny.net Token Authentication | CDN tooling | Node.js signer sorted parameters differently from the other signers | [#25](https://github.com/BunnyWay/BunnyCDN.TokenAuthentication/pull/25) | Under review |
@@ -74,7 +74,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | .github | — | SECURITY.md lists a mailbox that no longer accepts reports | [#121](https://github.com/cloudflare/.github/pull/121) | Under review |
 | OSWorld | — | fix(agents): parse accessibility-tree geometry without eval() | [#737](https://github.com/xlang-ai/OSWorld/pull/737) | Merged |
 | OSWorld | — | fix(metrics): reject unsafe tar members in compare_archive | [#738](https://github.com/xlang-ai/OSWorld/pull/738) | Merged |
-| weave | — | fix(weave): keep model output and other scores when one scorer raises | [#8128](https://github.com/wandb/weave/pull/8128) | Under review |
+| weave | — | fix(weave): keep model output and other scores when one scorer raises | [#8128](https://github.com/wandb/weave/pull/8128) | Closed |
 | adk-python | — | fix(artifacts): keep GcsArtifactService scopes separate when ids contain '/' | [#8538](https://github.com/google/adk-python/pull/8538) | Under review |
 | awesome-mcp-security | — | Add MCP honeypot write-up (A year of running a honeypot, five weeks of MCP) | [#525](https://github.com/Puliczek/awesome-mcp-security/pull/525) | Merged |
 | PrestaShop | — | Enforce virtual product download limits atomically | [#43781](https://github.com/PrestaShop/PrestaShop/pull/43781) | Under review |
@@ -137,4 +137,4 @@ Credited disclosures (write-ups in [My security fixes](https://github.com/bearte
 - **TruLens** (LLM evaluation): reported privately that the groundedness trivial-statement filter ran the LLM judge's reply through `eval()`, so a reply from an untrusted judge endpoint could run code on the evaluating machine. Fixed in TruLens 2.17.2 ([#3197](https://github.com/truera/trulens/pull/3197)) and credited in the [release notes](https://github.com/truera/trulens/releases/tag/trulens-2.17.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/trulens-groundedness-judge-reply-eval.md).
 - **Upstash Context7** (ctx7 CLI): reported privately that `setup`/`remove --project` could write or delete files outside the project. Fixed in ctx7 0.13.2 and credited in the [release notes](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
 
-Last updated: 21 December 2026.
+Last updated: 22 December 2026.
