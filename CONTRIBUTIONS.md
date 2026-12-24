@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**106 pull requests and 117 bug reports across 103 projects.**
+**106 pull requests and 119 bug reports across 105 projects.**
 
 ## Pull requests
 
@@ -137,4 +137,4 @@ Credited disclosures (write-ups in [My security fixes](https://github.com/bearte
 - **TruLens** (LLM evaluation): reported privately that the groundedness trivial-statement filter ran the LLM judge's reply through `eval()`, so a reply from an untrusted judge endpoint could run code on the evaluating machine. Fixed in TruLens 2.17.2 ([#3197](https://github.com/truera/trulens/pull/3197)) and credited in the [release notes](https://github.com/truera/trulens/releases/tag/trulens-2.17.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/trulens-groundedness-judge-reply-eval.md).
 - **Upstash Context7** (ctx7 CLI): reported privately that `setup`/`remove --project` could write or delete files outside the project. Fixed in ctx7 0.13.2 and credited in the [release notes](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
 
-Last updated: 24 December 2026.
+Last updated: 25 December 2026.
