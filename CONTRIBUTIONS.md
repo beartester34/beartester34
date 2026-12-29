@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**111 pull requests and 142 bug reports across 125 projects.**
+**111 pull requests and 144 bug reports across 126 projects.**
 
 ## Pull requests
 
@@ -43,7 +43,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | Snowflake Snowpark | Data tooling | Local testing overflowed integers for ShortType and ByteType | [#4570](https://github.com/snowflakedb/snowpark-python/pull/4570) | Under review |
 | awesome-honeypots | — | Add Bear Builds Honeynet dataset under Data Tools | [#187](https://github.com/paralax/awesome-honeypots/pull/187) | Merged |
 | awesome-threat-intelligence | — | Add Bear Builds Honeynet to Sources | [#530](https://github.com/hslatman/awesome-threat-intelligence/pull/530) | Under review |
-| apd-core | — | Add Bear Builds Honeynet under CyberSecurity | [#1295](https://github.com/awesomedata/apd-core/pull/1295) | Under review |
+| apd-core | — | Add Bear Builds Honeynet under CyberSecurity | [#1295](https://github.com/awesomedata/apd-core/pull/1295) | Merged |
 | awesome-mcp-security | — | Add Bear Builds Honeynet (MCP honeypot data) to Other Useful Resources | [#493](https://github.com/Puliczek/awesome-mcp-security/pull/493) | Closed |
 | awesome-security-hardening | — | Add New VPS? Do this. under GNU/Linux | [#230](https://github.com/decalage2/awesome-security-hardening/pull/230) | Under review |
 | control-arena | — | fix(bigcodebench): stop submitted code forging scorer results | [#990](https://github.com/UKGovernmentBEIS/control-arena/pull/990) | Under review |
@@ -137,4 +137,4 @@ Credited disclosures (write-ups in [My security fixes](https://github.com/bearte
 - **TruLens** (LLM evaluation): reported privately that the groundedness trivial-statement filter ran the LLM judge's reply through `eval()`, so a reply from an untrusted judge endpoint could run code on the evaluating machine. Fixed in TruLens 2.17.2 ([#3197](https://github.com/truera/trulens/pull/3197)) and credited in the [release notes](https://github.com/truera/trulens/releases/tag/trulens-2.17.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/trulens-groundedness-judge-reply-eval.md).
 - **Upstash Context7** (ctx7 CLI): reported privately that `setup`/`remove --project` could write or delete files outside the project. Fixed in ctx7 0.13.2 and credited in the [release notes](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
 
-Last updated: 29 December 2026.
+Last updated: 30 December 2026.
