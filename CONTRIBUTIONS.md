@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**113 pull requests and 145 bug reports across 128 projects.**
+**114 pull requests and 147 bug reports across 130 projects.**
 
 ## Pull requests
 
