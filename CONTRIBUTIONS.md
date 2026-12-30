@@ -2,7 +2,7 @@
 
 Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrastructure projects. Most fixes start with an issue that shows the bug; code fixes come with a test.
 
-**114 pull requests and 147 bug reports across 130 projects.**
+**115 pull requests and 148 bug reports across 131 projects.**
 
 ## Pull requests
 
@@ -40,7 +40,7 @@ Bugs I found and fixes I sent to LLM-evaluation, AI-safety, research and infrast
 | CrewAI | AI agents | A bare None in ReAct tool input reached the tool as the text "None" | [#9990](https://github.com/crewAIInc/crewAI/pull/9990) | Under review |
 | Hugging Face lighteval | LLM evaluation | Swiss legal and MixEval judges misread integer and multi-digit verdicts | [#1547](https://github.com/huggingface/lighteval/pull/1547) | Under review |
 | Ragas | LLM evaluation | DataCompyScore failed with datacompy 1.0 and later | [#3185](https://github.com/vibrantlabsai/ragas/pull/3185) | Under review |
-| Snowflake Snowpark | Data tooling | Local testing overflowed integers for ShortType and ByteType | [#4570](https://github.com/snowflakedb/snowpark-python/pull/4570) | Under review |
+| Snowflake Snowpark | Data tooling | Local testing overflowed integers for ShortType and ByteType | [#4570](https://github.com/snowflakedb/snowpark-python/pull/4570) | Closed |
 | awesome-honeypots | — | Add Bear Builds Honeynet dataset under Data Tools | [#187](https://github.com/paralax/awesome-honeypots/pull/187) | Merged |
 | awesome-threat-intelligence | — | Add Bear Builds Honeynet to Sources | [#530](https://github.com/hslatman/awesome-threat-intelligence/pull/530) | Under review |
 | apd-core | — | Add Bear Builds Honeynet under CyberSecurity | [#1295](https://github.com/awesomedata/apd-core/pull/1295) | Merged |
@@ -137,4 +137,4 @@ Credited disclosures (write-ups in [My security fixes](https://github.com/bearte
 - **TruLens** (LLM evaluation): reported privately that the groundedness trivial-statement filter ran the LLM judge's reply through `eval()`, so a reply from an untrusted judge endpoint could run code on the evaluating machine. Fixed in TruLens 2.17.2 ([#3197](https://github.com/truera/trulens/pull/3197)) and credited in the [release notes](https://github.com/truera/trulens/releases/tag/trulens-2.17.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/trulens-groundedness-judge-reply-eval.md).
 - **Upstash Context7** (ctx7 CLI): reported privately that `setup`/`remove --project` could write or delete files outside the project. Fixed in ctx7 0.13.2 and credited in the [release notes](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2). [Write-up](https://github.com/beartester34/security-fixes/blob/main/2026/context7-ctx7-project-symlinks.md).
 
-Last updated: 30 December 2026.
+Last updated: 31 December 2026.
